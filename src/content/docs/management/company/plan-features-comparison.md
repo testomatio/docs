@@ -129,7 +129,7 @@ Use the feature table below to explore specific capabilities in each area like t
 | Requirements: Analyze Suites and Test Cases                 |  ✖️  |      ✔️      |     ✔️     |
 | Requirements: Find Tests for Requirement                    |  ✖️  |      ✔️      |     ✔️     |
 | Generate Suite/Test Cases from Jira/Confluence Requirements |  ✖️  |      ✔️      |     ✔️     |
-| **AI Agents**                                               |  ✖️  |      ✖️      |     ✔️     |
+| **AI Agents**                                               |  ✖️  |      ✔️      |     ✔️     |
 
 ## Agile
 
@@ -179,7 +179,7 @@ Use the feature table below to explore specific capabilities in each area like t
 | API testing (postman/newman)                                                                      |  ✔️  |      ✔️      |     ✔️     |
 | Project management tools (github, gitlab, linear, azure)                                          |  ✖️  |      ✔️      |     ✔️     |
 | Issue trackers (GitHub, AzureDevOps, Linear, ClickUp, YouTrack,<br> GitLab, Shortcut, Confluence) |  ✖️  |      ✔️      |     ✔️     |
-| CI\CD (github, gitlab, azure, jenkins, circleci)                                                  |  ✖️  |      ✔️      |     ✔️     |
+| CI\CD (github, gitlab, azure, jenkins, circleci)                                                  |  ✔️  |      ✔️      |     ✔️     |
 | Jira                                                                                              |  ✖️  |      ✔️      |     ✔️     |
 | Testomat API                                                                                      |  ✖️  |      ✔️      |     ✔️     |
 
