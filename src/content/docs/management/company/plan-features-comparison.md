@@ -150,6 +150,7 @@ Use the feature table below to explore specific capabilities in each area like t
 | Backlog and sprint run coverage report                    |  ✖️  |      ✔️      |     ✔️     |
 | User stories traceability matrix                          |  ✖️  |      ✔️      |     ✔️     |
 | Milestones                                                |  ✖️  |      ✖️      |     ✔️     |
+| Approvals and Reviews                                     |  ✖️  |      ✖️      |     ✔️     |
 
 ## Reporting
 
