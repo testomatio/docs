@@ -270,7 +270,7 @@ Once a run is completed, it automatically appears in **Testomat.io** and in the 
 
 ![Run general information](./images/att68_401.png)
 
-For full report options (filters, exports, comparisons, etc.), you can **open the Run Reports in Testomat.io**, or to learn more, visit the [Run Reports documentation](https://docs.testomat.io/project/runs/reports/).
+For full report options (filters, exports, comparisons, etc.), you can **open the Run Reports in Testomat.io**, or to learn more, visit the [Run Report](https://docs.testomat.io/project/runs/run-report).
 
 ### Receive Reports in Jira
 

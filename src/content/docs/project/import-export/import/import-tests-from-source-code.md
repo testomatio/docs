@@ -122,5 +122,5 @@ On the **Tests** page, the tagged tests are listed as manual.
 ## Next steps
 
 - [Auto-Import](https://docs.testomat.io/project/import-export/auto-import) - re-import on each commit to keep the project in sync with your code.
-- [Run Reports](https://docs.testomat.io/project/runs/reports) - get detailed reports on each test execution.
+- [Run Report](https://docs.testomat.io/project/runs/run-report) - get detailed reports on each test execution.
 - [Test Plans Overview](https://docs.testomat.io/project/plans) - plan new tests, then automate from there.

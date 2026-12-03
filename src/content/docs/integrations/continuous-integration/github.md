@@ -143,5 +143,5 @@ The next steps (configuration, input variables, and launching runs) are the same
 ## Next Steps
 
 - [Continuous Integration](/integrations/continuous-integration/)
-- [Running Automated Tests](/project/runs/running-automated-tests/)
+- [Report Automated Tests](/project/runs/report-automated-tests)
 - [GitHub Issues Configuration](/integrations/issues-management/github/)

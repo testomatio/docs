@@ -144,7 +144,7 @@ After that, **Link to Issue** and **Report Defect** work on your tests and runs.
 
 :::
 
-For more on running tests, see [Running Tests Manually](https://docs.testomat.io/project/runs/running-tests-manually/#_top).
+For more on running tests, see [Launch a Manual Run](https://docs.testomat.io/project/runs/launch-a-manual-run).
 
 ## Read and share the report
 
@@ -156,7 +156,7 @@ Once the run is complete, Testomat.io automatically generates a report for you.
 
 ![Finished run report](./images/manual-testing-classic/7-finished-manual-run.png)
 
-To share the outcome with your team or stakeholders, use the share option on the report. For a deeper look at reports, see [Reports](https://docs.testomat.io/project/runs/reports/#_top).
+To share the outcome with your team or stakeholders, use the share option on the report. For a deeper look at reports, see [Run Report](https://docs.testomat.io/project/runs/run-report).
 
 ## Next steps
 

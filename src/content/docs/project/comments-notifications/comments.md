@@ -75,5 +75,5 @@ The same applies in the other direction: a comment left in a target project is n
 ## Next steps
 
 - [Mentions and notifications](./mentions-and-notifications.md)
-- [Running tests manually](https://docs.testomat.io/project/runs/running-tests-manually)
+- [Launch a Manual Run](https://docs.testomat.io/project/runs/launch-a-manual-run)
 - [Sharing Tests and Suites](https://docs.testomat.io/project/tests/sharing-tests-and-suites)

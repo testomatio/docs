@@ -1,7 +1,70 @@
 ---
 title: Overview
+description: Everything you do on the Runs page in Testomat.io - launching manual, automated, and mixed runs, executing tests, managing runs, organizing them into RunGroups, and reading and sharing reports.
 ---
 
-import DirectoryLinks from '/src/components/DirectoryLinks.astro';
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import runsOverview from "./images/runs-overview.mp4"
 
-<DirectoryLinks directory="project/runs" />
+<video width="960" autoplay muted playsinline controls>
+  <source src={runsOverview} type="video/mp4" />
+</video>
+
+The **Runs** page is where tests turn into results. You launch a run, your testers or your CI fill it in, and Testomat.io turns it into a report you can share.
+
+{/* The headings only feed "On this page"; the cards are what readers click. */}
+<div class="runs-categories">
+<CardGrid>
+
+## Launch Runs
+
+<LinkCard title="Launch Runs" description="Start a run your way: manual, automated, or both, in one environment or many." href="/project/runs/run-types" />
+
+## Execute a Run
+
+<LinkCard title="Execute a Run" description="Set results, share the work with your team, and keep track of time and changes." href="/project/runs/set-test-results" />
+
+## Manage Runs
+
+<LinkCard title="Manage Runs" description="Run tests again, find the runs you need, and keep the Runs page tidy." href="/project/runs/relaunch-a-run" />
+
+## RunGroups
+
+<LinkCard title="RunGroups" description="Collect the runs of one sprint, release, or build in a group and see their combined result." href="/project/runs/create-and-copy-rungroups" />
+
+## Reports
+
+<LinkCard title="Reports" description="Read the results, find out why tests failed, and share them with your team." href="/project/runs/run-report" />
+
+</CardGrid>
+</div>
+
+<style>{`
+  .runs-categories h2,
+  .runs-categories .sl-heading-wrapper {
+    position: absolute !important;
+    width: 1px; height: 1px; margin: 0; padding: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+`}</style>
+
+{/* "On this page": each category opens its first article instead of scrolling. */}
+<script>{`
+  (function () {
+    var targets = {
+      '#launch-runs': '/project/runs/run-types/',
+      '#execute-a-run': '/project/runs/set-test-results/',
+      '#manage-runs': '/project/runs/relaunch-a-run/',
+      '#rungroups': '/project/runs/create-and-copy-rungroups/',
+      '#reports': '/project/runs/run-report/'
+    };
+    function relink() {
+      document.querySelectorAll('starlight-toc a, mobile-starlight-toc a').forEach(function (a) {
+        var to = targets[a.getAttribute('href')];
+        if (to) a.setAttribute('href', to);
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', relink);
+    else relink();
+  })();
+`}</script>

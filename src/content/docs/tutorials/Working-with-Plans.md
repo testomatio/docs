@@ -57,7 +57,7 @@ For the full run walkthrough, see [Run Manual Tests](https://docs.testomat.io/ge
 
 :::note
 
-For [Automated](https://docs.testomat.io/getting-started/#run-automated-tests) or [Mixed](https://docs.testomat.io/project/runs/running-manual-and-automated-tests/#how-to-launch-mixed-runs) plans, the Launch button only works once [Continuous Integration](https://docs.testomat.io/integrations/continuous-integration/#_top) is set up. Manual plans have no such requirement.
+For [Automated](https://docs.testomat.io/getting-started/#run-automated-tests) or [Mixed](https://docs.testomat.io/project/runs/launch-a-mixed-run) plans, the Launch button only works once [Continuous Integration](https://docs.testomat.io/integrations/continuous-integration/#_top) is set up. Manual plans have no such requirement.
 
 :::
 
@@ -65,5 +65,5 @@ For [Automated](https://docs.testomat.io/getting-started/#run-automated-tests) o
 
 * See [Plans page](https://docs.testomat.io/project/plans) for more information.
 * Run your plan whenever you need it in [Run Manual Tests](https://docs.testomat.io/getting-started/#run-manual-tests) and [Run Automated Tests](https://docs.testomat.io/getting-started/#run-automated-tests).
-* Prepare a plan run to start later with [Scheduled Runs](https://docs.testomat.io/project/runs/managing-runs/#scheduled-runs).
-* Keep plans tidy with labels, see [Tags & Labels](https://docs.testomat.io/project/runs/managing-runs/#tags-and-labels-on-manual-run-page).
+* Prepare a plan run to start later with [Save the Run for Later](https://docs.testomat.io/project/runs/launch-a-manual-run#save-the-run-for-later).
+* Keep plans tidy with labels, see [Customize the Run View](https://docs.testomat.io/project/runs/customize-the-run-view#change-what-the-list-shows).
