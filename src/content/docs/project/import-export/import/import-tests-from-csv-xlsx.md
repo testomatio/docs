@@ -110,6 +110,6 @@ You can also run this import from a script through Public API v2. The API accept
 
 ## Next steps
 
-* [Running Tests Manually](https://docs.testomat.io/project/runs/running-tests-manually) - run the tests you just imported and record the results.
+* [Launch a Manual Run](https://docs.testomat.io/project/runs/launch-a-manual-run) - run the tests you just imported and record the results.
 * [Labels and Custom Fields](https://docs.testomat.io/advanced/tags-labels/labels-and-custom-fields) - organize imported tests by severity, type, or any field your team uses.
 * [Import Tests From Source Code](https://docs.testomat.io/project/import-export/import/import-tests-from-source-code) - have automated tests too? Connect them to the same project.

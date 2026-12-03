@@ -99,6 +99,6 @@ With Bulk Restore, you can:
 
 :::note
 
-**Runs activity in Pulse** tracks all purge actions for transparency. Permanently deleted Runs cannot be restored. Full details: [Runs Activity Tracked in Pulse](https://docs.testomat.io/project/runs/managing-runs/#runs-activity-tracked-in-pulse).
+**Runs activity in Pulse** tracks all purge actions for transparency. Permanently deleted Runs cannot be restored. Full details: [Track Purges in Pulse](https://docs.testomat.io/project/runs/purge-runs-and-rungroups#track-purges-in-pulse).
 
 :::

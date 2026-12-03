@@ -1,148 +1,78 @@
 ---
 title: Custom Statuses
-description: Learn how to use custom test result statuses in Testomat.io. This guide explains how to configure additional result messages, apply them during manual test runs, and use them for advanced analytics and reporting.
+description: Add your own statuses on top of passed, failed, and skipped in Testomat.io - set them up in settings, pick them during a manual run, filter runs and tests by them, and chart them in analytics.
 type: article
 url: https://docs.testomat.io/project/runs/custom-statuses
 head:
   - tag: meta
     attrs:
       name: keywords
-      content: custom test statuses, manual test management, QA test result customization, software testing workflow, test result labeling, advanced test filtering, test case tracking, QA reporting tools, testing analytics, filter test runs, query language for testing, RQL TQL filters, custom test outcomes, passed failed skipped test status, categorize test results, improve test visibility, test execution tracking, test result analysis, quality assurance tools, test automation support, testing dashboard customization, test case result statuses, manual QA process optimization
+      content: custom statuses, result status, known issue, blocked, needs review, RQL, TQL, has_custom_status, custom_status, analytics, Testomat.io
 ---
 
-## Custom Statuses
+Passed, failed, and skipped don't always tell the whole story. A failed test can be a new bug or a known issue. A skipped test can be blocked or not ready. Custom statuses add that reason to the result.
 
-Custom Statuses let QA teams extend the context of test results by going beyond the standard test results — PASSED, FAILED, and SKIPPED. They are especially useful in manual testing to capture workflow-specific outcomes that default results alone cannot express.
+Each custom status belongs to one result. You pick the result first, then the status that explains it.
 
-Each custom status is linked to one of the default test results and can:
+![Diagram: Result → custom status → insight - PASSED → "Needs review" → filters and analytics](./images/custom-statuses/diagram.png)
 
-- Clarify the reason behind a passed, failed, or skipped result
-- Indicate follow-up actions or required next steps
-- Enhance filtering and analysis using a query language
+## Set Up Custom Statuses
 
-### How to Configure Custom Statuses
+New projects come with a ready set of statuses. Change them to match how your team works.
 
-When you create a new project, the system provides a set of default custom statuses to help you get started right away. However, you can fully customize these statuses to better fit your team’s workflow and testing needs. Let's see how it works.
+1. Go to **Settings** in the sidebar.
+2. Open **Custom statuses**.
+3. Click the field for a result, for example **Custom statuses when test is passed**.
+4. Enter one status per line.
+5. Click **Update**.
 
-1. Open **Settings** in the sidebar
-2. Click on the **Custom Statuses** tab
+![The Custom statuses page with the fields for passed, failed, and skipped tests](./images/custom-statuses/1-custom-statuses-settings.png)
 
-![Custom Statuses](./images/att_1.png)
+The new statuses show up in every manual run.
 
-You can now add or edit existing statuses by clicking on the relevant field where you want to make changes.
+Short, action-oriented names like **Blocked** or **Needs review** are the easiest to filter and read in a report. If you rename a status later, update the queries and charts that use it.
 
-3. Write a report message per line, for example, **'Needs review'**
-4. Click the **'Update'** button to save the changes
+## Use a Custom Status in a Run
 
-![Update button](./images/att_2.png)
+Pick a result for a test, and the statuses for that result appear under the result buttons. Click one to add it.
 
-The same actions can be applied to each field, such as **'Custom statuses when test is failed'** or **'Custom statuses when test is skipped'**.
+![Custom statuses under the PASSED button, with Management decision selected](./images/custom-statuses/2-selecting-custom-status.png)
 
-### How to Apply Custom Statuses During Test Execution
+The status adds detail. The [result](https://docs.testomat.io/project/runs/set-test-results) stays passed, failed, or skipped.
 
-Custom statuses appear as an additional optional field below the standard test results: PASSED, FAILED, and SKIPPED. When you select one of these standard results during a manual test run, the custom statuses configured specifically for that result become available.
+## Filter by Custom Status
 
-For example, if your test result is **'PASSED'**, you can optionally select a custom status configured for **'PASSED'**, such as **'Needs review'** or another one.
+**In one run.** Click the custom status filter in the status row at the top of the run. It lists every status used in the run, with the number of tests. Click a status to see its tests.
 
-![Apply Custom Statuses During Test Execution](./images/gif_1.gif)
+![The custom status filter with the statuses used in the run](./images/custom-statuses/3-custom-status-filter.png)
 
-:::note
-
-Custom statuses do not replace the standard test results; they provide an additional layer of detail. They are only available after selecting a standard result. If no standard result is chosen, the custom status field remains hidden.
-
-:::
-
-For detailed steps on setting test results during manual runs, see:
-[How to Set Test Case Results in Manual Run](https://docs.testomat.io/project/runs/running-tests-manually/#how-to-set-test-case-results-in-manual-run).
-
-### How to Filter Test Results by Custom Statuses
-
-Find what matters quickly by filtering your test results based on custom statuses — either within a single run or across multiple runs using Query Language.
-
-- **Quick Filter**: Use the Custom Statuses dropdown in the Run sidebar or Run Report to view results within a single test run
-
-![Quick filter](./images/gif_2.gif)
-
-- **Advanced Filter (Query Language)**: Use query language to search across runs or tests and combine filters for deeper analysis
-
-**Filtering in Runs Query Editor**
-
-1. Go to the **Runs** tab in the sidebar
-2. Click on Query Language Editor at the top of the page
-   (Or simply start typing in the search field)
-
-![Query Language Editor](./images/att_3.png)
-
-3. In the Runs Query Editor, enter your query,
-
-- Filter by a single custom status:
+**Across runs.** On the **Runs** page, click the **Query Language Editor** button next to the search field, or start typing in the search field. Enter a query with `has_custom_status`, and click **Apply**.
 
 ```ini
 has_custom_status == 'Known issue'
 ```
 
-- Filter by multiple statuses:
-
 ```ini
 has_custom_status in ['Expected behavior','Minor issue','Management decision']
 ```
 
-4. Click the **Apply** button
+![A has_custom_status query in the Runs Query Editor](./images/custom-statuses/4-custom-status-search-tql-runs.png)
 
-![Apply_button](./images/att_4.png)
-
-After applying the query, you will see a filtered list of test runs that match your criteria. This helps you quickly understand how much of your testing scope falls under a particular custom status.
-
-![query result](./images/att_5.png)
-
-**Filtering in Tests Query Editor**
-
-In contrast, the Tests Query Editor uses the field **custom_status** to filter individual tests by their custom status.
-
-1. Go to the **Tests** tab in the sidebar
-2. Click on Query Language Editor at the top of the page
-   (Or simply start typing in the search field)
-
-![Tests Query Language Editor](./images/att_8.png)
-
-3. In the Tests Query Editor, enter your query,
-
-- Filter by a single custom status:
+**Across tests.** On the **Tests** page, the same query uses `custom_status`.
 
 ```ini
 custom_status in ['Expected behavior','Minor issue','Management decision']
 ```
 
-- Filter by multiple statuses:
+![A custom_status query in the Tests Query Editor](./images/custom-statuses/5-custom-status-search-tql-tests.png)
 
-```ini
-custom_status in ['Expected behavior','Minor issue','Management decision']
-```
+Prefer plain words? With AI features turned on, type your request in the editor, and AI writes the query for you. See [Write a Query in Plain Words](https://docs.testomat.io/advanced/tql/#write-a-query-in-plain-words).
 
-4. Click the **Apply** button
+For every variable you can use, see [Runs variables](https://docs.testomat.io/advanced/tql/#runs-variables) and [Tests variables](https://docs.testomat.io/advanced/tql/#tests-variables).
 
-![Apply](./images/att_9.png)
+## Chart Custom Statuses in Analytics
 
-After applying the query, you will see a filtered list of tests that match your criteria. This helps you quickly identify tests categorized under a particular custom status.
-
-![Result](./images/att_10.png)
-
-See the Query Language documentation for a full list of available variables to use in run and test queries — including custom statuses:
-
-- [Run Query Language (RQL) documentation for run queries](https://docs.testomat.io/advanced/tql/#runs-variables)
-- [Test Query Language (TQL) documentation for test queries](https://docs.testomat.io/advanced/tql/#tests-variables)
-
-### How to Use Custom Statuses in Analytics
-
-You can use Сustom Statuses in Analytics to gain better visibility into your testing outcomes — both at the run level and the test level.
-
-**Custom Charts** help you:
-
-- Track the status and progress of tests over time
-- Identify recurring issues or bottlenecks
-- Make informed decisions based on detailed test outcome trends
-
-**Example queries for test runs (RQL)**:
+Custom charts show how statuses change over time, so recurring blockers stand out. Use these queries for runs:
 
 ```ini
 
@@ -152,9 +82,7 @@ has_custom_status in ['Expected behavior', 'Minor issue', 'Management decision']
 
 ```
 
-![Custom Statuses_Analytics](./images/att_6.png)
-
-**Example queries for individual tests (TQL)**:
+And these for tests:
 
 ```ini
 
@@ -164,32 +92,11 @@ custom_status in ['Expected behavior', 'Minor issue', 'Management decision']
 
 ```
 
-![Test_Custom Statuses_Analytics](./images/att_11.png)
+![A custom_status query for a new custom chart in Analytics](./images/custom-statuses/6-custom-status-search-tql-analytics.png)
 
-Additionally, use the Timeline view in the sidebar to visualize how custom statuses evolve over time across runs and tests.
+The **Timeline** view in the sidebar shows the same statuses over time. See [Create a Custom Chart](https://docs.testomat.io/project/analytics/#create-a-custom-chart).
 
-![Timeline view](./images/att_7.png)
+## Next Steps
 
-For detailed instructions on creating and customizing charts, see:
-[How to Use Custom Charts with Test Runs](https://docs.testomat.io/project/analytics/#how-to-use-custom-charts-with-test-runs).
-
-:::note
-
-Keep queries up to date. If your team updates or renames custom statuses, update your queries accordingly, including those used in analytics dashboards. Otherwise, the filters may not return the expected results or and relevant data may be missed.
-
-:::
-
-**Use Cases:**
-
-- Add a custom status to clarify the reason behind a test result (e.g. further investigation needed, blocked by dependencies, waiting for implementation)
-- Highlight tests that require specific follow-up actions, such as re-execution, review, or coordination with other teams
-- Categorize skipped or failed tests to reflect different workflow conditions or business decisions
-- Use meaningful labels to improve visibility and collaboration during triage or reporting
-
-**Tips:**
-
-- Keep custom statuses short and action-oriented
-- Use consistent naming conventions for easier filtering
-- Regularly review and remove unused statuses to avoid clutter
-- Maintain consistent names across projects to improve team collaboration
-- Avoid long descriptive phrases; use concise labels like Blocked, Needs Review, etc.
+- [Set Test Results](https://docs.testomat.io/project/runs/set-test-results)
+- [Find and Pin Runs](https://docs.testomat.io/project/runs/find-and-pin-runs)

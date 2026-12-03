@@ -131,7 +131,7 @@ To add multiple tests at once by listing their names, rather than adding each on
 
 ## Run Manual Tests
 
-Read full article: [Running Tests Manually](https://docs.testomat.io/project/runs/running-tests-manually/).
+Read full article: [Launch a Manual Run](https://docs.testomat.io/project/runs/launch-a-manual-run).
 
 There are two main ways to start a manual run:
 
@@ -209,7 +209,7 @@ All imported tests are marked as "Automated" by default. Please, check that the 
 
 ## Run Automated Tests
 
-Read full article: [Running Automated Tests](https://docs.testomat.io/project/runs/running-automated-tests/).
+Read full article: [Report Automated Tests](https://docs.testomat.io/project/runs/report-automated-tests).
 
 To start Run Automated Tests:
 1. Go to the **Runs** page. 

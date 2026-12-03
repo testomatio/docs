@@ -50,7 +50,7 @@ By default, only Owners and Managers can share tests and suites. You can allow a
 
 ![Sharing setting on the Project settings page](./images/sharing-tests-and-suites/1-sharing-settings.png)
 
-The **Sharing** block also holds **Share Living Docs** and **Enable Public Report**. These are separate features - see [Living Documentation](https://docs.testomat.io/advanced/living-doc) and [Share Report Publicly](https://docs.testomat.io/project/runs/reports#share-report-publicly).
+The **Sharing** block also holds **Share Living Docs** and **Enable Public Report**. These are separate features - see [Living Documentation](https://docs.testomat.io/advanced/living-doc) and [Share a Public Link](https://docs.testomat.io/project/runs/share-a-run-report#share-a-public-link).
  
 | Setting | Who can share |
 | --- | --- |

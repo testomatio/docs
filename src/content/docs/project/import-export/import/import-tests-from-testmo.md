@@ -70,5 +70,5 @@ Your tests are saved as feature files. Leave the checkbox clear and they arrive 
 ## Next steps
 
 * [Import from CSV/XLSX](https://docs.testomat.io/project/import-export/import/import-tests-from-csv-xlsx) - the column reference and every other supported format.
-* [Running Tests Manually](https://docs.testomat.io/project/runs/running-tests-manually) - run the tests you just imported and record the results.
+* [Launch a Manual Run](https://docs.testomat.io/project/runs/launch-a-manual-run) - run the tests you just imported and record the results.
 * [Labels and Custom Fields](https://docs.testomat.io/advanced/tags-labels/labels-and-custom-fields) - organize your imported tests by priority, type, or any Testmo field.

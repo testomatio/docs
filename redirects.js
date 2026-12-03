@@ -6,9 +6,9 @@ const redirects = {
     "/project/import-export/import/import-tests-from-csvxls": "/project/import-export/import/import-tests-from-csv-xlsx",
     "/project/import-export/import/import-tests-from-csvxlsx/": "/project/import-export/import/import-tests-from-csv-xlsx",
     "/getting-started/test-design": "/project/tests",
-    "/getting-started/running-tests-manually": "/project/runs/running-tests-manually",
-    "/getting-started/running-automated-tests": "/project/runs/running-automated-tests",
-    "/getting-started/managing-runs": "/project/runs/managing-runs",
+    "/getting-started/running-tests-manually": "/project/runs/launch-a-manual-run",
+    "/getting-started/running-automated-tests": "/project/runs/report-automated-tests",
+    "/getting-started/managing-runs": "/project/runs",
     "/usage/steps-database": "/project/steps-snippets/steps",
     "/usage/pulse": "/project/pulse",
     "/usage/analytics": "/project/analytics",
@@ -114,6 +114,15 @@ const redirects = {
     "/advanced/browser-extension/screen-recording": "/advanced/browser-extension/attachments",
     "/advanced/browser-extension/console-network-log": "/advanced/browser-extension/attachments",
     "/advanced/browser-extension/step-recorder": "/advanced/browser-extension/create-tests",
+    "/project/runs/running-tests-manually": "/project/runs/launch-a-manual-run",
+    "/project/runs/running-automated-tests": "/project/runs/report-automated-tests",
+    "/project/runs/running-manual-and-automated-tests": "/project/runs/launch-a-mixed-run",
+    "/project/runs/environments": "/project/runs/run-tests-in-multiple-environments",
+    "/project/runs/managing-runs": "/project/runs",
+    "/project/runs/rungroups": "/project/runs/create-and-copy-rungroups",
+    "/project/runs/archive-runs-and-groups": "/project/runs/archive-and-unarchive-runs",
+    "/project/runs/reports": "/project/runs/run-report",
+    "/project/runs/temporary-tests-notes": "/project/runs/notes-in-a-run",
 }
 
 export default redirects
