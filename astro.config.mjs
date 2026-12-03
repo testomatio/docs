@@ -511,6 +511,7 @@ export default defineConfig({
 							{ label: 'IP Restrictions', link: '/management/company/ip-restrictions' },
 							{ label: 'Trials', link: '/management/company/trials' },
 							{ label: 'Subscriptions', link: '/management/company/subscriptions' },
+							{ label: 'Usage-Based Billing', link: '/management/company/usage-based-billing' },
 							{ label: 'Plan Features Comparison', link: '/management/company/plan-features-comparison' },
 						],
 					},
