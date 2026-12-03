@@ -29,7 +29,7 @@ You authorize once. After that, the extension finds each project's API key on it
 2. Copy the token, paste it into **Access token**, and click **Connect**.
 3. On the **Choose a project** screen, find your project and click it.
 
-That's it — the panel is connected. You can switch to another project any time from the panel header.
+The panel is connected. You can switch to another project any time from the panel header.
 
 :::note
 

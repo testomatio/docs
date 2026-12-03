@@ -88,6 +88,8 @@ export default defineConfig({
 					label: 'Getting Started',
 					items: [
 						{ label: 'Start from Scratch', link: '/getting-started'},
+						{ label: 'Switch Between Projects', link: '/getting-started/switch-projects'},
+						{ label: 'Explore Testomat.io Apps', link: '/getting-started/testomat-apps'},
 					],
 				},
         			{
@@ -120,26 +122,57 @@ export default defineConfig({
 							collapsed: true,
 							items: [
 								{ label: 'Overview', link: '/project/tests' },
-								{ label: 'Classical vs BDD', link: '/project/tests/classical-vs-bdd' },
-								{ label: 'Classical Test Case Editor', link: '/project/tests/classical-test-case-editor' },
-								{ label: 'BDD Test Case Editor', link: '/project/tests/bdd-test-case-editor' },
-								{ label: 'Converting to BDD', link: '/project/tests/converting-to-bdd' },
-								{ label: 'Copying Tests and Suites', link: '/project/tests/copying-tests-and-suites' },
-								{ label: 'Move Tests', link: '/project/tests/move-tests' },
-								{ label: 'Bulk Test Selection', link: '/project/tests/bulk-test-selection' },
-								{ label: 'Test Tree Display', link: '/project/tests/test-tree-display' },
-								{ label: 'Restoring Deleted Tests', link: '/project/tests/restoring-deleted-tests' },
-								{ label: 'Undetaching Tests', link: '/project/tests/undetaching-tests' },
-								{ label: 'Test URL and ID', link: '/project/tests/test-url-and-id' },
-								{ label: 'Create a Test', link: '/project/tests/create-a-test' },
-								{ label: 'Test Steps and Expected Results', link: '/project/tests/test-steps-and-expected-results' },
-								{ label: 'Edit Test Steps', link: '/project/tests/edit-test-steps' },
-								{ label: 'Test Attachments', link: '/project/tests/test-attachments' },
-								{ label: 'Suites and Folders', link: '/project/tests/suites-and-folders' },
-								{ label: 'Tags, Labels, and Assignees', link: '/project/tests/tags-labels-and-assignees' },
-								{ label: 'Test Priority', link: '/project/tests/test-priority' },
-								{ label: 'Dynamic Parameters', link: '/project/tests/dynamic-parameters' },
-								{ label: 'Sharing Tests and Suites', link: '/project/tests/sharing-tests-and-suites' },
+								{
+									label: 'Concepts',
+									collapsed: true,
+									items: [
+										{ label: 'Classical Test Case Editor', link: '/project/tests/classical-test-case-editor' },
+										{ label: 'BDD Test Case Editor', link: '/project/tests/bdd-test-case-editor' },
+										{ label: 'Group Scenarios with Gherkin Rules', link: '/project/tests/gherkin-rules' },
+										{ label: 'Classical vs BDD', link: '/project/tests/classical-vs-bdd' },
+										{ label: 'Converting to BDD', link: '/project/tests/converting-to-bdd' },
+									],
+								},
+								{
+									label: 'Create and Edit Tests',
+									collapsed: true,
+									items: [
+										{ label: 'Suites and Folders', link: '/project/tests/suites-and-folders' },
+										{ label: 'Create a Test', link: '/project/tests/create-a-test' },
+										{ label: 'Test Steps and Expected Results', link: '/project/tests/test-steps-and-expected-results' },
+										{ label: 'Edit Test Steps', link: '/project/tests/edit-test-steps' },
+										{ label: 'Test Attachments', link: '/project/tests/test-attachments' },
+										{ label: 'Tags, Labels, and Assignees', link: '/project/tests/tags-labels-and-assignees' },
+										{ label: 'Test Priority', link: '/project/tests/test-priority' },
+										{ label: 'Dynamic Parameters', link: '/project/tests/dynamic-parameters' },
+									],
+								},
+								{
+									label: 'Organize Tests',
+									collapsed: true,
+									items: [
+										{ label: 'Copying Tests and Suites', link: '/project/tests/copying-tests-and-suites' },
+										{ label: 'Move Tests', link: '/project/tests/move-tests' },
+										{ label: 'Bulk Test Selection', link: '/project/tests/bulk-test-selection' },
+										{ label: 'Test Tree Display', link: '/project/tests/test-tree-display' },
+									],
+								},
+								{
+									label: 'Recover Tests',
+									collapsed: true,
+									items: [
+										{ label: 'Restoring Deleted Tests', link: '/project/tests/restoring-deleted-tests' },
+										{ label: 'Undetaching Tests', link: '/project/tests/undetaching-tests' },
+									],
+								},
+								{
+									label: 'Share Tests',
+									collapsed: true,
+									items: [
+										{ label: 'Sharing Tests and Suites', link: '/project/tests/sharing-tests-and-suites' },
+										{ label: 'Test URL and ID', link: '/project/tests/test-url-and-id' },
+									],
+								},
 							],
 						},
 						{
@@ -217,6 +250,14 @@ export default defineConfig({
 							collapsed: true,
 							items: [
 								{ label: 'Plans', link: '/project/plans', },
+							],
+						},
+						{
+							label: 'Reviews',
+							collapsed: true,
+							items: [
+								{ label: 'Approvals and Reviews', link: '/project/approvals-and-reviews' },
+								{ label: 'Review Items in Bulk', link: '/project/review-items-in-bulk' },
 							],
 						},
 						{

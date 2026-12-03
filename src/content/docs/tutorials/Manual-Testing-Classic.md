@@ -60,7 +60,7 @@ Test cases always live inside a suite, so you make a suite first. A suite is jus
 
 ![Create new suite](./images/manual-testing-classic/2-create-suite.png)
 
-That's it. Your suite appears in the tree on the left. 
+Your suite appears in the tree on the left. 
 
 You can add as many suites as you like, and group them in folders later if you need to.
 

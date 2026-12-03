@@ -114,6 +114,38 @@ The report is now being shared. You have several options,
 
 ![Shared report](images/att8_263.png)
 
+### Restrict Members List
+
+Keep the list of company members private. This helps when SSO adds every employee to the company, and not everyone needs to see the other members or their projects.
+
+1. Go to **Companies** and open your company.
+2. Open **Company Settings**.
+3. Open **Permissions**.
+4. Turn on **Restrict Members List**.
+
+![The Restrict Members List toggle on the Permissions page of Company Settings](images/restrict-members-list.png)
+
+Now only these people can open the company members page:
+
+| Role | Access |
+| --- | --- |
+| **Owner** | Sees all members and their projects |
+| **Managers**, or RBAC roles with the **Company Members** permission | See all members and their projects |
+| **Accountants** | See all members and their projects |
+| Everyone else | See the company in the **Companies** list. When they open it, they stay on **Companies** and see the message "You don't have permission to view the company members list". |
+
+Read-only users can't open the company page in any case. They see the message "Access to company for read-only user is forbidden", whether the setting is on or off.
+
+Project managers can still pick any company member when they invite people to their projects. Teammates who work in the same project still see each other as the authors of runs, comments, and reviews.
+
+You can turn the setting off at any time. The members list is then visible again.
+
+:::note
+
+**Restrict Members List** is available to the company owner on every plan.
+
+:::
+
 ### AI
 
 The AI Features section allows company members to utilize AI-powered capabilities for enhanced test management and data analysis. With AI enabled, teams can automate routine tasks, gain deeper insights, and improve overall efficiency.

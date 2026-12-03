@@ -24,6 +24,28 @@ Access to the API goes through **access tokens**. Only a system or a person with
 | **Project token** | One project | Importing tests and reporting results |
  
 ![Testomat.io - Access Tokens](./images/1-access-tokens.png)
+
+### Sign In to Testomat.io Apps
+
+Testomat.io apps, such as the browser extension, Testeiya, and the Jira app, connect to your Testomat.io account with an access token. Testomat.io creates this token for you, so you don't have to make one by hand.
+
+1. In the app, choose to authorize with Testomat.io. In the browser extension, click **Open Testomat.io & authorize**.
+2. Sign in to Testomat.io, if you aren't signed in yet.
+3. On the authorize page, check the app name and your email.
+4. Click **Authorize**. Testomat.io creates an access token that is valid for 1 year.
+5. Paste the token into the app. In the browser extension, paste it into **Access token** and click **Connect**.
+
+![The Authorize page and the Connect to Testomat.io panel of the browser extension](./images/oauth-authorize.png)
+
+The app is now connected. It can read and change the same projects that you can.
+
+The token shows on **Account → Access tokens** with the label **Authorized for** and the app name. To stop the access of an app, pause or delete its token there. The app stops working with your account right away.
+
+:::note
+
+You can also connect an app with a general token that you create yourself.
+
+:::
  
 ## Log in to the API
  
@@ -116,6 +138,57 @@ Public API v2 uses the same request and response shape for every endpoint. That 
 Public API v2 also lets you import suites from a CSV, XLS, or XLSX file, share tests and suites in bulk by their IDs or labels, and create and update milestones.
 
 Run responses also include when a run was launched and finished, and the test runs list can return the test version and description for each result.
+
+### Company Endpoints
+
+Company owners and managers can work with the whole company through Public API v2: list its users and projects, and create tokens for automation.
+
+Use a **general token** of a company owner or manager. Project tokens don't work for these endpoints. Send the token in the header:
+
+`Authorization: Bearer <your general token>`
+
+| Method | Endpoint | What it does |
+| --- | --- | --- |
+| `GET` | `/api/v2/companies/{company_id}/users` | Lists the company users with their role (`owner`, `manager`, `qa`, `billing`, `readonly`) and status (`active`, `paused`, `removed`) |
+| `GET` | `/api/v2/companies/{company_id}/projects` | Lists all company projects, including the projects you aren't a member of |
+| `POST` | `/api/v2/companies/{company_id}/tokens` | Creates a general token, or a project token when you send `project_id` |
+| `POST` | `/api/v2/companies/{company_id}/tokens/refresh` | Gives a token a new key |
+
+`{company_id}` is the company slug.
+
+#### Create a Token
+
+```bash
+POST /api/v2/companies/{company_id}/tokens
+
+{
+  "name": "CI token",
+  "project_id": "my-project"
+}
+```
+
+| Field | What it means |
+| --- | --- |
+| `name` | The token name. |
+| `project_id` | Optional. The project slug. With it, you get a project token. Without it, you get a general token. To create a project token, you need write access to that project. |
+| `expires_at` | Optional. When the token expires. By default, in 3 months. |
+| `permanent` | Optional. `true` creates a token that never expires. Only a request made with a permanent token can do this. |
+
+The response returns the new key in `api_key`. Copy it and keep it safe.
+
+#### Refresh a Token
+
+```bash
+POST /api/v2/companies/{company_id}/tokens/refresh
+
+{
+  "api_key": "testomat_EXAMPLETOKEN"
+}
+```
+
+You get a new key for the same token. A temporary token also gets 3 more months. A permanent token stays permanent.
+
+For the full request and response format, see [Testomat.io API Reference](https://app.testomat.io/docs/public-api).
  
 ### Testomat.io MCP Server v2.0
  
