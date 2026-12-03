@@ -2,7 +2,7 @@
 title: Overview
 ---
 
-import DirectoryLinks from '/src/components/DirectoryLinks.astro';
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 import testsOverview from "./images/tests-overview.mp4"
 
 <video width="960" autoplay muted playsinline controls>
@@ -15,4 +15,59 @@ This section explains how that works: how a project stores tests, how [suites an
 Start with the project type. Every project is either [**Classical**](https://docs.testomat.io/project/tests/classical-test-case-editor) or [**BDD**](https://docs.testomat.io/project/tests/bdd-test-case-editor). You choose it when you create the project, and you can't change it later. That one choice decides which editor you get, where your tags are kept, and how your tests connect to your code.
 Not sure which type you have? Start with [Classical vs BDD](https://docs.testomat.io/project/tests/classical-vs-bdd).
 
-<DirectoryLinks directory="project/tests" />
+{/* The headings only feed "On this page"; the cards are what readers click. */}
+<div class="tests-categories">
+<CardGrid>
+
+## Concepts
+
+<LinkCard title="Concepts" description="Learn how Classical and BDD projects store tests, and how to move a project to BDD." href="/project/tests/classical-test-case-editor" />
+
+## Create and Edit Tests
+
+<LinkCard title="Create and Edit Tests" description="Build suites, write tests and steps, and add files, tags, priority, and parameters." href="/project/tests/suites-and-folders" />
+
+## Organize Tests
+
+<LinkCard title="Organize Tests" description="Copy, move, and select tests in bulk, and set up the test tree the way you like." href="/project/tests/copying-tests-and-suites" />
+
+## Recover Tests
+
+<LinkCard title="Recover Tests" description="Bring back deleted tests from the Trash Bin and restore detached tests." href="/project/tests/restoring-deleted-tests" />
+
+## Share Tests
+
+<LinkCard title="Share Tests" description="Share tests between projects, and copy the URL or ID of a test." href="/project/tests/sharing-tests-and-suites" />
+
+</CardGrid>
+</div>
+
+<style>{`
+  .tests-categories h2,
+  .tests-categories .sl-heading-wrapper {
+    position: absolute !important;
+    width: 1px; height: 1px; margin: 0; padding: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+`}</style>
+
+{/* "On this page": each category opens its first article instead of scrolling. */}
+<script>{`
+  (function () {
+    var targets = {
+      '#concepts': '/project/tests/classical-test-case-editor/',
+      '#create-and-edit-tests': '/project/tests/suites-and-folders/',
+      '#organize-tests': '/project/tests/copying-tests-and-suites/',
+      '#recover-tests': '/project/tests/restoring-deleted-tests/',
+      '#share-tests': '/project/tests/sharing-tests-and-suites/'
+    };
+    function relink() {
+      document.querySelectorAll('starlight-toc a, mobile-starlight-toc a').forEach(function (a) {
+        var to = targets[a.getAttribute('href')];
+        if (to) a.setAttribute('href', to);
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', relink);
+    else relink();
+  })();
+`}</script>

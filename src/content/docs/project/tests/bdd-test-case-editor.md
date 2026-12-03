@@ -86,7 +86,7 @@ A suite has one language. All scenarios in the suite use it. Without the `# lang
 
 :::note
 
-The `Rule` keyword is not supported yet in any language.
+You can group scenarios with the `Rule` keyword in any language. See [Group Scenarios with Gherkin Rules](https://docs.testomat.io/project/tests/gherkin-rules).
 
 :::
 

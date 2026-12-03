@@ -37,7 +37,7 @@ The runs and their tests show on the left. The group statistics show on the righ
 
 ![The Combined Report with the runs and tests on the left and the group statistics on the right](./images/combined-report-stats.png)
 
-The **Rungroups, runs** list shows each run with its status, defects, assignee, and finish time.
+The **Rungroups, runs** list is a table with fixed columns: the run title, environment, number of tests, defects, status, assignee, and finish time.
 
 The **Tests** matrix shows each test in a row and each run in a column. The column number matches the run in the list above. A dash means that the test is not in that run.
 

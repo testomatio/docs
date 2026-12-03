@@ -337,6 +337,19 @@ launched_at >= '2025-07-01' and launched_at <= '2025-07-31' and finished_at >= '
 
 ```
 
+## Approval Variables
+
+Search tests and runs by their review status. These variables work on the **Tests** and **Runs** pages.
+
+| Variable | What it finds | Example |
+| --- | --- | --- |
+| `approval_status` | Items with this review status: `none`, `requested`, `approved`, or `rejected` | `approval_status == 'approved'` |
+| `requested_from` | Items that wait for this person's review | `requested_from == 'me'` |
+| `approved_by` | Items this person approved | `approved_by == 'me'` |
+| `rejected_by` | Items this person sent back with requested changes | `rejected_by in ['Bob', 'alice@example.com']` |
+
+Use a name or an email for a person. `me` means you. See [Approvals and Reviews](https://docs.testomat.io/project/approvals-and-reviews).
+
 ## Filter By Priority
 
 Priority variable allow additional comparisons operators to be used `>` `<` `>=`, `<=`. So you can select tests with a priority higher than normal:

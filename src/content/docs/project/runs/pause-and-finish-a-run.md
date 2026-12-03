@@ -30,7 +30,7 @@ When every test has a result, click **Finish Run** at the top right. You can als
 
 ![The Finish Run button in a manual run](./images/pause-and-finish-a-run/2-finish-run-button.png)
 
-That's it. The run is closed, and its report is ready to share.
+The run is closed, and its report is ready to share.
 
 ## Change a Result in a Finished Run
 

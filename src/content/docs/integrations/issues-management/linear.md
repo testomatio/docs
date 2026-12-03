@@ -131,6 +131,8 @@ Testomat.io updates the attachment when the test status changes. When you unlink
 
 Add a Linear issue as a requirement to plan tests from it. Testomat.io imports the title and the description. See [Linear as a Requirement Source](https://docs.testomat.io/advanced/ai-powered-features/ai-requirements#linear-as-a-requirement-source).
 
+A Linear issue that is already linked to a suite becomes a requirement in one click: open the suite, click **Set requirements**, open the **Linked issues** tab, and click **Convert**. See [Convert a Linked Issue to a Requirement](https://docs.testomat.io/advanced/ai-powered-features/ai-requirements#convert-a-linked-issue-to-a-requirement).
+
 Testomat.io also adds the requirement to the Linear issue as an attachment, together with the suites and tests linked to it. When you unlink or delete the requirement, Testomat.io removes these attachments.
 
 Linear requirements refresh **once a day**. To pull the latest version right away, open the requirement, click the **⋯** menu, and select **Refresh Requirement**.
