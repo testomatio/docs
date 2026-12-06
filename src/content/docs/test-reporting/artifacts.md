@@ -11,11 +11,9 @@ head:
 ---
 
 
-To inspect a failing test additional files (usually screenshots, videos or traces) can be attached to a test. These files are called test artifacts.
+Test artifacts are files attached to a test, such as screenshots, videos, and traces. They help you find out why a test failed.
 
-Testomat.io Reporter uses a custom S3 bucket for artifacts which can be obtained from any S3 provider, like AWS, DigitalOcean and others. This makes artifacts storage to be independent from Testomat.io Application. In case you decide to stop using it, you still control your data. It is also up to you to clean old artifacts when you don't need them.
-
-By using external storage Testomat.io allows getting full control over how the storage is used. You can either clean up old test artifacts or contrary extend storage to store all history for all periods. S3 was chosen as a de-facto standard for file storage so all cloud providers support it. If you don't have S3 storage yet, you can purchase one from your favorite cloud provider and create a new bucket (storage space) on it. Testomat.io has no direct access to artifacts storage.
+Testomat.io stores artifacts in your own S3 bucket, not on its servers. You can use any S3 provider, for example AWS, DigitalOcean, or Google Cloud. Your data stays under your control: you decide how long to keep the files and when to delete them, even if you stop using Testomat.io.
 
 ## Set Up S3 Bucket
 
@@ -23,15 +21,15 @@ To have test artifacts uploaded you need to create S3 Object Storage bucket on A
 
 <Aside type="caution" title="Important">
 
-You need to obtain the following credentials: `ACCESS_KEY_ID`, `SECRET_ACCESS_KEY`, `BUCKET`, `REGION`, `ENDPOINT` (not required for AWS) to access S3 bucket. Then to to [Configuration](#configuration) section to enable S3 access.
+You need to obtain the following credentials: `ACCESS_KEY_ID`, `SECRET_ACCESS_KEY`, `BUCKET`, `REGION`, `ENDPOINT` (not required for AWS) to access S3 bucket. Then go to [Configuration](#configuration) section to enable S3 access.
 
 </Aside>
 
-## Overview
+## Artifact Upload Flow
 
 Test artifacts can be uploaded with **public (default) or private** access to a bucket
 
-![Test Artifacts](./images/artifacts.png)
+![The reporter uploads artifacts to your S3 bucket, and Testomat.io shows them by their links](./images/artifacts.png)
 
 1. Reporter sends a file to S3 storage and sends link back
 2. Testomat.io displays artifacts by the link in public mode or pre-signed links in private mode
@@ -54,14 +52,18 @@ Stored files will be served publicly via an appropriately configured ACL (Access
 
 ### Private Access
 
-If you need a more secure approach use **private access** mode. In this case, you will need to configure access credentials for Testomat.io, so it could access files inside a bucket.
+If you need a more secure approach, use **private access** mode. Testomat.io then needs its own access to the bucket to show the files:
 
-First, add `TESTOMATIO_PRIVATE_ARTIFACTS=1` environment value.
-Then provide the same S3 credentials in "Settings > Artifacts" section of a project, so [Testomat.io Application](https://testomat.io) could connect to the same bucket and fetch uploaded artifacts.
+1. Add the `TESTOMATIO_PRIVATE_ARTIFACTS=1` environment variable.
+2. In Testomat.io, go to **Settings** → **Artifacts**.
+3. Turn on **Use Private URLs for Test Artifacts**.
+4. Fill in the same S3 credentials that the reporter uses.
 
-Links to files will be pre-signed and expire automatically in 10 minutes.
+![The Use Private URLs for Test Artifacts toggle and the S3 credentials on the Artifacts settings page](./images/artifacts/1-use-private-urls-for-artifacts.png)
 
-![Testomatio - Private Access](./images/Test_artifacts.png)
+Links to files are pre-signed and expire in 10 minutes.
+
+If you use AWS, you can turn on **Use IAM Role for Test Artifacts access** instead. It is the most secure way for Testomat.io to access the bucket.
 
 > Test Artifacts settings are available only to managers and owners of a project!
 
@@ -80,11 +82,22 @@ Recommended way is to set S3 bucket credentials as environment variables:
 - `S3_BUCKET` - Bucket name.
 - `S3_ENDPOINT` - for providers other than AWS
 
-If you use Testomat.io Application, you can set those variables inside **Settings > Artifacts** page: enable "Share credentials" toggle to pass credentials into reporter and fill in S3 credentials into the displayed form.
+If you use Testomat.io Application, you can set those variables inside **Settings > Artifacts** page: turn on **Share credentials with Testomat.io Reporter** to pass credentials into reporter and fill in S3 credentials into the displayed form.
 
-![Testomatio - Configuration](./images/Configuration.png)
+![Testomatio - Configuration](./images/artifacts/2-share-credentials-reporter.png)
 
 In this case Testomat.io Reporter will obtain S3 credentials for server and use them to save artifacts.
+
+### Store Logs and Stack Traces as Artifacts
+
+Long logs and stack traces can make a report heavy. You can save them as artifact files in your bucket instead:
+
+1. Go to **Settings > Artifacts**.
+2. Turn on **Share credentials with Testomat.io Reporter** and fill in the S3 credentials.
+3. Turn on **Store logs and stack traces as artifacts**.
+4. Click **Save**.
+
+From the next run, the reporter saves logs and stack traces to your bucket as artifact files.
 
 Alternatively, you can configure reporter by using environment variables. If `S3_BUCKET` environment variable is defined reporter will start uploading test artifacts.
 
@@ -208,9 +221,9 @@ S3_FORCE_PATH_STYLE=true
 
 Google Cloud Storage can work via S3 protocol if **Interoperability mode** is enabled.
 
-![Testomatio - Google Cloud Storage](./images/Google_Cloud.png)
-
 Open Cloud Storage. Create a bucket for artifacts, then inside Settings select "Interoperability". Create `ACCESS_KEY` and `SECRET_ACCESS_KEY` for the current user.
+
+![The Interoperability tab in Google Cloud Storage settings](./images/Google_Cloud.png)
 
 ```bash
 S3_ENDPOINT=https://storage.googleapis.com
@@ -220,50 +233,59 @@ S3_BUCKET=testomatio
 S3_REGION=us-east1
 ```
 
-Please note, that you need to enable [Use Private URLs for Test Artifacts](https://docs.testomat.io/project/runs/reporter/artifacts/#privacy) in Testomat.io Project Settings if you configure bucket credentials on Testomat.io side.
+Please note, that you need to enable [Use Private URLs for Test Artifacts](#private-access) in Testomat.io Project Settings if you configure bucket credentials on Testomat.io side.
 
-#### Cloudflare R2 and integration with Testomatio
+### Cloudflare R2
 
-##### 1. Creating a Bucket in Cloudflare R2
+Create a bucket and an API token in Cloudflare, then add the credentials to Testomat.io.
 
-- **Cloudflare Dashboard:** [https://dash.cloudflare.com/](https://dash.cloudflare.com/)
-- **Steps:**
+#### Create a Bucket
 
-  - Navigate to the **R2** section and select the option to create a new bucket.
-  - Choose a unique name and a region for the bucket.
+1. In the [Cloudflare dashboard](https://dash.cloudflare.com/), go to **R2 Object Storage** → **Overview**.
+2. Click **Create bucket**.
+3. Enter the **Bucket name**.
+4. Select the **Location** and the **Default storage class**.
+5. Click **Create bucket**.
 
-    ![Create a new bucket](./images/cloudr2-01.png)
+![Create bucket on the R2 Overview page](./images/cloudr2-01.png)
 
-    ![Set bucket name](./images/cloudr2-02.png)
+![The Create a bucket page with the bucket name](./images/cloudr2-02.png)
 
-## 2. Creating API Keys for the Bucket
+#### Create an API Token
 
-- **Purpose:** To ensure secure access to the bucket.
-- **Steps:**
+1. On the R2 **Overview** page, click **API** → **Use R2 with APIs**.
+2. In **Select API**, select **S3 Compatible API**.
+3. Click **Create an API token**.
+4. Click **Create API token**.
+5. Enter the **Token name**.
+6. In **Permissions**, select **Object Read & Write**.
+7. Select **Apply to specific buckets only** and select your bucket.
+8. Click **Create API Token**.
+9. Copy the **Access Key ID**, the **Secret Access Key**, and the endpoint.
+10. Click **Finish**.
 
-  - Go to the access management or API section.
-  - Generate a new API key with read/write permissions.
-  - Save and verify the generated key.
+![Use R2 with APIs in the API menu](./images/cloudr2-03.png)
 
-    ![Generate API keys for bucket](./images/cloudr2-03.png)
+![S3 Compatible API in the Use R2 with APIs window](./images/cloudr2-04.png)
 
-    ![Select Api variant](./images/cloudr2-04.png)
+![The Create API token button on the API Tokens page](./images/cloudr2-05.png)
 
-    ![Create Api key](./images/cloudr2-05.png)
+![The Object Read & Write permission for one bucket](./images/cloudr2-06.png)
 
-    ![Set permissions for Api key](./images/cloudr2-06.png)
+![The Access Key ID, Secret Access Key, and endpoint of the new token](./images/cloudr2-07.png)
 
-    ![Copy Api key](./images/cloudr2-07.png)
+:::note
 
-## 3. Connecting the Bucket to Testomatio
+Cloudflare shows the keys only once. Save them before you click **Finish**.
 
-- **Overview:** Integration with R2 streamlines testing and data management.
-- **Configuration:**
+:::
 
-  - In the Testomatio panel, enter the API keys and bucket address.
-  - Configure the paths and access parameters as required.
+#### Add the Credentials to Testomat.io
 
-    ![Set bucket credentials](./images/cloudr2-08.png)
+1. In Testomat.io, go to **Settings** → **Artifacts**.
+2. Fill in **ACCESS_KEY_ID**, **SECRET_ACCESS_KEY**, **BUCKET**, and **ENDPOINT** with the values from Cloudflare.
+
+![The S3 credentials on the Artifacts settings page](./images/artifacts/3-bucket-credentials.png)
 
 ## Adding Artifacts
 
@@ -307,11 +329,11 @@ global.testomatioArtifacts.push('img/file.png');
 global.testomatioArtifacts.push({ name: 'Screenshot', path: 'img/file.png' });
 ```
 
-Artifacts will be uploaded for the current test when it is finished:
+Artifacts will be uploaded for the current test when it is finished.
 
 If everything was configured correctly test artifacts will be uploaded on the next run.
 
-If S3 credentials are not set, artfact file will be ignored.
+If S3 credentials are not set, artifact file will be ignored.
 
 ### Other Frameworks
 
@@ -354,7 +376,7 @@ print("file://" + pathToScreenshot)
 
 Attaching a screenshot to the Ruby test
 
-```python
+```ruby
 puts "file://" + path_to_screenshot
 ```
 

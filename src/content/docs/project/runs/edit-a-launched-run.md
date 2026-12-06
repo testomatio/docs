@@ -56,6 +56,8 @@ The new tests show on the **New added tests** tab, ready for results.
 
 Tests that are already in the run are marked **Already in run**, and you can't select them again, so the run has no duplicates. To add automated tests to a manual run, turn on **Run Automated as Manual**. You can add tests from a plan and single tests in the same edit.
 
+A data-driven test shows one row for each example, with the data of that example. The **New added tests** and **All tests in run** counters count these rows. If you remove any row of a newly added data-driven test, Testomat.io removes the whole test with all its examples.
+
 ## Remove a Test and Bring It Back
 
 Removing a test from a run doesn't delete it from the project.
@@ -94,6 +96,17 @@ You can edit only tests that are still **Pending**.
 :::
 
 The test is updated in the project too, and the change shows in the test's history. See [Test History in a Run](https://docs.testomat.io/project/runs/test-history-in-a-run).
+
+## If This Doesn't Work
+
+If the progress of the run changes a lot after you add tests, for example from 80% to 6%, refresh the run:
+
+1. Click the extra menu (`⋯`) above the test list in the run.
+2. Select **Refresh structure**.
+
+The progress and the counters are recounted for all tests in the run.
+
+If the progress still looks wrong, send a screenshot of the progress bar and the status counters to our support team.
 
 ## Next Steps
 

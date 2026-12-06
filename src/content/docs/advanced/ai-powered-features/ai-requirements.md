@@ -65,6 +65,8 @@ You can enbable AI at any time on Company Settings page by following the instruc
 
 - **'Display by Suites':** Work with the requirements at the **Suite level**. All suites are displayed in one list alongside their linked requirements. It helps identify suites that lack coverage and allows you to attach or detach requirements easily, and as well change the requirement details.
 
+When the key of a requirement is the same as its title, the list shows only the title.
+
 ## Add Requirements to an Empty Project
 
 You can add requirements to a new project to drive test generation from the start.
@@ -113,7 +115,7 @@ To unlink the requirement from the suite, follow Steps 1-3 and on **'Attached to
 
 ## Convert a Linked Issue to a Requirement
 
-Turn a Jira issue that is linked to a suite into a requirement. You do not need to enter the issue again on the **Requirements** page.
+Turn a Jira or Linear issue that is linked to a suite into a requirement. You do not need to add the issue again on the **Requirements** page.
 
 1. Open the suite.
 2. Click **Set requirements**.
@@ -124,11 +126,9 @@ Turn a Jira issue that is linked to a suite into a requirement. You do not need 
 
 Testomat.io creates the requirement and attaches it to the suite. You see it on the **Attached to suite** tab. From there, you can use AI to analyze the requirement and generate tests.
 
-:::note
+If the issue is already a requirement, Testomat.io uses the existing requirement. You never get a duplicate.
 
-The **Linked issues** tab shows Jira issues only.
-
-:::
+You can also convert an issue on the **Issues** page: click **Convert** in the row of a Jira or Linear issue.
 
 ## Jira as a Requirement Source
 
