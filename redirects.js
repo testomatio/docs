@@ -1,4 +1,6 @@
 const redirects = {
+    "/advanced/ai-powered-features/ai-powered-features": "/advanced/ai-powered-features",
+    "/advanced/ai-features/ai-powered-features": "/advanced/ai-powered-features",
     "/getting-started/test-plans": "/project/plans",
     "/getting-started/import-tests-from-cucumber": "/project/import-export/import/import-tests-from-cucumber",
     "/getting-started/import-tests-from-source-code": "/project/import-export/import/import-tests-from-source-code",

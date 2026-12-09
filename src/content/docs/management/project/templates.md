@@ -64,7 +64,7 @@ Marking a template as default means it will be auto-applied every time you creat
 
 :::
 
-- **Set labels**: click to open an additional sidebar where you can select from existing Labels and Custom Fields. Only items that were previously configured (as described in the <a href="https://docs.testomat.io/advanced/tags-labels/#how-to-add-labels--custom-fields" target="_blank">How to Add Labels & Custom Fields</a>) will be available for selection. To use new ones, you must define them first using the linked guide;
+- **Set labels**: click to open an additional sidebar where you can select from existing Labels and Custom Fields. Only items that were previously configured (as described in the <a href="https://docs.testomat.io/advanced/tags-labels/labels-and-custom-fields/#create-labels--custom-fields" target="_blank">Create Labels & Custom Fields</a>) will be available for selection. To use new ones, you must define them first using the linked guide;
 
 :::note
 
@@ -270,7 +270,7 @@ If a variable is empty or undefined, the section will not be rendered.
 - [Additional comments, reproduction frequency, related tickets]
 ```
 
-You can find additional examples of markdown-formatted test cases in the documentation here: [Examples of Markdown Written Test Cases](https://docs.testomat.io/project/tests/classical-test-case-editor/#examples-of-markdown-written-test-cases).
+You can find additional examples of markdown-formatted test cases in the documentation here: [Steps and Expected Results](https://docs.testomat.io/project/tests/classical-test-case-editor/#steps-and-expected-results).
 
 **Suite Template**
 
@@ -421,7 +421,7 @@ Testomat.io supports integration with a wide range of issue management systems, 
 - Shortcut
 - Confluence pages
 
-Learn more: [How to connect to an Issue Management System (IMS)](https://docs.testomat.io/integrations/issues-management/#connect-to-ims)
+Learn more: [How to connect to an Issue Management System (IMS)](https://docs.testomat.io/integrations/issues-management/#how-to-connect-to-ims)
 
 Once the integration with your preferred issue management system is set up and linked, you can easily create and link issues directly from your test runs using predefined templates.
 

@@ -1,8 +1,8 @@
 ---
-title: AI-Agents
+title: AI Agents
 description: Discover Testomat.io’s AI Agents — intelligent tools designed to automate test management tasks like identifying flaky tests, enhancing descriptions, and converting projects to BDD. Learn how these agents help optimize your test suites, improve traceability, and reduce manual effort across large-scale testing projects.
 type: article
-url: https://docs.testomat.io/advanced/ai-features/ai-agents
+url: https://docs.testomat.io/advanced/ai-powered-features/ai-agents
 head:
   - tag: meta
     attrs:
@@ -10,51 +10,32 @@ head:
       content: Testomat.io, AI Agents, AI-powered test management, flaky test detection, test description improvement, BDD conversion, automated test optimization, test lifecycle automation, Pulse integration, test cleanup, behavior-driven development, automated QA workflows, test labeling, requirement traceability, AI in software testing, test intelligence
 ---
 
-## AI-Agents
+AI Agents take care of routine work across the whole project: they analyze your tests, add labels, rewrite descriptions, or build a BDD version of the project in one go.
 
-Testomat.io introduces another AI-powered feature — **AI-Agents** — designed to automate and enhance key aspects of your test management workflow using machine learning and intelligent logic.
-
-- **Deep Analyze** - Deeply analyzes the project and provides a comprehensive overview of the running status and coverage of tests.
-- **Improve Test Descriptions** - Go through all tests with descriptions and improve their markdown formatting. This action won't change the content, only improves the formatting. Applied changes can be safely reverted in Pulse.
-- **Write Descriptions from Code** - Updates all automated tests which have no description by analyzing their code and writing descriptions.
-- **Mark Flaky Tests** - Adds "Flaky" label to all flaky tests detected by analytics. Update analytics settings to customize flaky detection.
-- **Mark Failed Tests** - Adds "Failed" label to all tests that failed all the time. Analytics will detect tests that failed for last month.
-- **Transform Project to BDD** - Creates a new project with all the tests converted to BDD Gherkin format.
-
-![AI Agents](./images/AI_agents.gif)
+![AI Agents grouped by what they do: Analyze, Label, Rewrite, and Create, with where each result appears](./images/ai-agents-overview.png)
 
 :::note
 
-These powerful AI-features are available in the **Enterprise plan**.
+AI Agents are available on the **Enterprise plan**.
 
 :::
 
-### 1. 🔎 Deep Analyze
+## Deep Analyze
 
-**'Deep Analyze'** is an intelligent AI-agent that performs a comprehensive audit of your testing project. It provides a clear overview of test execution, coverage, and identifies critical gaps that could block a release — ideal for QA leads, product managers, and teams preparing for production readiness.
+Deep Analyze audits your project and shows whether it's ready for a release. It checks execution status, stability, and coverage, maps tests to modules and features, and finds missing, never-run, and placeholder tests. It also points out gaps in business logic, security, and performance testing, and suggests how to close them.
 
-#### Key Capabilities
-
-- **Analyzes entire test suites** for execution status, stability, and coverage.
-- **Summarizes functional areas** by mapping tests to key modules or features.
-- **Identifies missing, never-executed, or placeholder tests**.
-- **Highlights critical gaps** in business logic, security, and performance testing.
-- **Assesses release readiness** based on the test history for the period you choose (14 days by default).
-- **Provides actionable recommendations** to close gaps and improve completeness.
-
-![Deep Analyze](./images/Deep_analyze.gif)
-
-#### Launch Deep Analyze
+### Launch Deep Analyze
 
 1. Open the **Tests** page.
 2. Click the **⋯** button in the top-right corner, the last one next to **Chat with Tests**.
 3. Select **AI Agents**.
-
-![The Tests page menu with AI Agents selected](./images/ai-agents-menu.png)
-
 4. In the **Agents** window, select **Deep Analyze** in the list on the left. Its parameters open on the right.
 5. Set the parameters, or keep the defaults.
 6. Click **Launch Agent**.
+
+![The Tests page menu with AI Agents selected](./images/ai-agents-menu.png)
+
+If the agent already ran in the last day, Testomat.io offers to open that result first. Click **Launch Anyway** to start a new run.
 
 ![The Agents window with Deep Analyze selected and its parameters](./images/deep-analyze-parameters.png)
 
@@ -67,105 +48,42 @@ These powerful AI-features are available in the **Enterprise plan**.
 | **Min tests in suite** | Skips suites with fewer tests than this number. 5 by default. |
 | **Additional instructions** | Tells the agent what to focus on, for example "Focus on payment flows and ignore onboarding tests". |
 
-If the agent already ran in the last day, Testomat.io offers to open that result first. Click **Launch Anyway** to start a new run.
-
 On a large project, the analysis can take a while. You can close the window and find the result later in **Insights**.
 
----
+## Label Tests
 
-### 2. 🍿 Mark Flaky Tests
+These agents find tests that need your attention and mark them, so you can filter by the label or status and review them.
 
-**'Mark Flaky Tests'** uses execution analytics to automatically detect flaky tests—those that intermittently pass or fail without code changes—and labels them accordingly. This improves visibility and helps teams isolate unstable tests.
+| Agent | Marks the test as | Which tests |
+| --- | --- | --- |
+| **Mark Flaky Tests** | **Flaky** label | Tests that pass and fail without code changes, as detected by Analytics. To change the detection rules, see **Analytics Settings**. |
+| **Mark Failed Tests** | **Failed** label | Tests that failed every time over the past month. |
+| **Auto Detach Automated Tests** | **Detached** status | Automated tests that haven't run in the last 45 days. |
 
-#### Key Capabilities
+![Tests with the Flaky label](./images/Marked_Flaky.png)
 
-- **Automatically labels flaky tests** based on execution patterns.
-- **Isolates unreliable tests** to reduce CI/CD noise and instability.
-- **Improves test reliability** by enabling targeted review.
-- **Streamlines triage** with a consistent "Flaky" label.
-- **Supports customization** through Analytics Settings for detection rules and thresholds.
+Detached tests stay in the project, so you can decide whether you still need them.
 
-![Mark Flaky Tests](./images/Marked_Flaky.png)
+![Automated tests marked as Detached](./images/Detached_automated_tests.png)
 
----
+## Rewrite Tests
 
-### 3. 🚩 Mark Failed Tests
+These agents work on many tests at once, so you don't have to edit them one by one.
 
-**'Mark Failed Tests'** identifies tests that have failed 100% of the time over the past month and labels them as "Failed." This helps surface persistent issues that could block releases or degrade pipeline reliability.
+| Agent | What it changes |
+| --- | --- |
+| **Improve Test Descriptions** | Formats every description with Markdown, such as lists, emphasis, and separate steps and results, and fixes grammar and punctuation. The meaning stays the same. |
+| **Write Descriptions from Code** | Reads the code of automated tests that have no description and writes one for each. |
+| **Transform Project to BDD** | Rewrites every test in Gherkin format with Given/When/Then steps and puts them in a new project. |
 
-#### Key Capabilities
+![A test description formatted by Improve Test Descriptions](./images/Improve_test_description.png)
 
-- **Labels tests as "Failed"** if they have a 100% failure rate over the past month.
-- **Highlights critical failures** that require immediate attention.
-- **Improves visibility** into long-standing issues across the suite.
-- **Enables targeted filtering** and prioritization through labeling.
+## Undo Agent Changes
 
-![Mark Failed Tests](./images/Failed_tests.png)
+Every change an agent makes to your tests is recorded in **Pulse**. To undo it, open Pulse, find the change, and click **Rollback**. See [Pulse](https://docs.testomat.io/project/pulse).
 
----
+## Next Steps
 
-### 4. 📝 Improve Test Descriptions
-
-**'Improve Test Descriptions'** automatically enhances the formatting and readability of test case descriptions using Markdown — without changing the original content. It ensures descriptions are structured, easy to scan, and consistent across the project.
-
-#### Key Capabilities
-
-- **Parses existing descriptions** to detect structure and intent.
-- **Applies clean Markdown formatting**, including bullet points, emphasis, and separation of steps/results.
-- **Preserves original meaning** while improving presentation.
-- **Standardizes phrasing** for clarity and consistency.
-- **Cleans up grammar and punctuation** for professional polish.
-- **Non-destructive edits** — all changes can be reverted via **Rollback** button in Pulse.
-
-![Improve Test Description](./images/Improve_test_description.png)
-
----
-
-### 5. 🧙‍♂️ Write Descriptions from Code
-
-**'Write Descriptions from Code'** generates human-readable test descriptions by analyzing the test logic directly from code. It helps teams understand test intent without diving into implementation — especially useful in large repositories or during onboarding.
-
-#### Key Capabilities
-
-- **Generates descriptions** for automated tests lacking documentation.
-- **Analyzes code logic** to produce accurate summaries.
-- **Reduces manual effort** in documenting test cases.
-- **Improves onboarding** and cross-functional understanding.
-- **Supports traceability** and project clarity.
-- **All changes are reversible** via Pulse.
-
-![Write Description from Code](./images/Write_description_from_code.gif)
-
----
-
-### 6. 🎁 Transform Project to BDD
-
-**'Transform Project to BDD'** automatically converts your existing test project into BDD format using Gherkin syntax. It rewrites each test into the Given/When/Then structure, creating a new project that follows behavior-driven development practices.
-
-#### Key Capabilities
-
-- **Analyzes existing test cases** and rewrites them in Gherkin format.
-- **Creates a new project** with the converted BDD test suite.
-- **Supports Given/When/Then syntax** for clarity and structure.
-- **Eliminates manual rewriting**, accelerating BDD adoption.
-- **Improves collaboration** with non-technical stakeholders.
-- **Standardizes test style** across teams and projects.
-
-![Transform Project to BDD](./images/Transform_Project_to_BDD.gif)
-
----
-
-### 7. 🐷 Auto Detach Automated Tests
-
-**'Auto Detach Automated Tests'** identifies automated tests that haven’t been executed in the last 45 days and marks them as "Detached." This helps keep your test suite clean, relevant, and easier to manage.
-
-#### Key Capabilities
-
-- **Scans execution history** to detect unexecuted tests.
-- **Automatically detaches inactive tests**, flagging them for review.
-- **Supports test suite optimization** by surfacing potentially obsolete tests.
-- **Reduces noise** in dashboards and analytics.
-- **Improves test lifecycle management** by highlighting stale cases.
-- **Non-destructive** — detached status can be reverted via Pulse.
-
-![Auto Detach Automated Tests](./images/Detached_automated_tests.png)
+- [AI Insights](https://docs.testomat.io/advanced/ai-powered-features/ai-insights)
+- [AI for Suites and Folders](https://docs.testomat.io/advanced/ai-powered-features/ai-for-suites)
+- [AI Skills](https://docs.testomat.io/advanced/ai-powered-features/ai-skills)

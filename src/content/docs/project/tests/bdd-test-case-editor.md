@@ -21,7 +21,7 @@ A BDD project stores tests as Gherkin scenarios. Each suite is a `.feature` file
 
 :::note
 
-A project is either Classical or BDD, and the type cannot be changed after creation. To move from Classical to BDD, you create a new BDD project and transfer the tests - manually, or with the Transform Project to BDD AI agent. There is no supported way to move from BDD to Classical. See [Classical vs BDD](https://docs.testomat.io/project/tests/classical-vs-bdd) and [AI-Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents).
+A project is either Classical or BDD, and the type cannot be changed after creation. To move from Classical to BDD, you create a new BDD project and transfer the tests - manually, or with the Transform Project to BDD AI agent. There is no supported way to move from BDD to Classical. See [Classical vs BDD](https://docs.testomat.io/project/tests/classical-vs-bdd) and [AI Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents).
 
 :::
 
@@ -99,7 +99,7 @@ The same steps, such as `Given I am on the login page`, can be reused:
 
 Reused steps have one big advantage: when a step changes, you edit it in one place and every scenario that uses it is updated.
 
-See [Steps Database](https://docs.testomat.io/project/steps-snippets/steps/#how-to-reuse-steps-from-steps-database) for the full picture.
+See [Reuse Steps in Tests](https://docs.testomat.io/project/steps-snippets/reuse-steps-in-tests) for the full picture.
 
 ## Automation Mapping
 
@@ -124,7 +124,7 @@ To connect your scenarios to real code, import your feature files. See [Import C
 
 :::note
 
-As Gherkin alternative, you can use a Classical project and write CodeceptJS code that reads like BDD, such as `I.click('Login')`. See [Classical vs BDD](https://docs.testomat.io/project/tests/classical-vs-bdd#moving-between-project-types).
+As Gherkin alternative, you can use a Classical project and write CodeceptJS code that reads like BDD, such as `I.click('Login')`. See [Classical vs BDD](https://docs.testomat.io/project/tests/classical-vs-bdd#connecting-to-code).
 
 :::
 
@@ -147,8 +147,8 @@ From this page you can also:
 | **Edit** | Opens the feature file editor. |
 | **Set milestone** | Links the suite to a [milestone](https://docs.testomat.io/advanced/milestones), such as a sprint or a release. |
 | **Set labels** | Adds labels or custom fields. |
-| **Set requirements** | Links the suite to a requirement document, so you can see what the scenarios are meant to cover. See [AI-Requirements](https://docs.testomat.io/advanced/ai-powered-features/ai-requirements). |
-| **Suggest Tests** | Lets AI propose new scenarios based on the suite description. See [AI-Powered Features](https://docs.testomat.io/advanced/ai-powered-features/ai-powered-features). |
+| **Set requirements** | Links the suite to a requirement document, so you can see what the scenarios are meant to cover. See [Link a Requirement to a Suite](https://docs.testomat.io/project/requirements/link-and-manage-requirements#link-a-requirement-to-a-suite). |
+| **Suggest Tests** | Lets AI propose new scenarios based on the suite description. See [Suggest Tests for a Suite](https://docs.testomat.io/advanced/ai-powered-features/ai-for-suites/#suggest-tests-for-a-suite). |
 | **Add new test** | Adds a scenario without opening the editor. Type a title and click **Create**. Turn on **Bulk** to add several at once, one title per line. |
 
 ## Feature File Editor
@@ -262,4 +262,4 @@ To link by ID:
 
 - [Classical Test Case Editor](https://docs.testomat.io/project/tests/classical-test-case-editor)
 - [Classical vs BDD](https://docs.testomat.io/project/tests/classical-vs-bdd)
-- [AI-Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents)
+- [AI Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents)

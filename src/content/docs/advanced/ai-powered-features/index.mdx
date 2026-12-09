@@ -1,7 +1,51 @@
 ---
-title: Overview
+title: AI-Powered Features
+description: Turn on AI in Testomat.io, find the AI features for suites, tests, runs, plans, requirements, and Insights, and learn how the AI window works.
+type: article
+url: https://docs.testomat.io/advanced/ai-powered-features
+head:
+  - tag: meta
+    attrs:
+      name: keywords
+      content: Testomat.io, AI-powered features, AI window, Regenerate, Follow Up, Show Diff, Save as Description, Groq, Amazon Bedrock, AI provider, enable AI
 ---
 
 import DirectoryLinks from '/src/components/DirectoryLinks.astro';
+
+AI in Testomat.io helps you write tests, understand results, and keep your project in order. It works in Classical and BDD projects.
+
+AI is turned off by default. To turn it on, see the [AI section in Administration](https://docs.testomat.io/management/company/administration/#ai). Testomat.io works with [Groq](https://groq.com/), which runs open-source models such as Llama and doesn't train them on your data. You can also connect your own models through **Amazon Bedrock**. Turn on AI only if your data isn't sensitive and sharing it meets your privacy rules.
+
+## Find the AI Features
+
+![AI features grouped by where you use them: suites and folders, test descriptions, runs and plans, and Insights](./images/ai-features-overview.png)
+
+| Where you work | What AI does | Article |
+| --- | --- | --- |
+| **Tests** page, a suite, or a folder | Chat with your tests, plan the project structure, summarize a suite, suggest missing tests, analyze a suite | [AI for Suites and Folders](https://docs.testomat.io/advanced/ai-powered-features/ai-for-suites) |
+| A test | Write or improve the description, turn code or screenshots into steps, suggest test data, find duplicates, review quality | [AI for Test Descriptions](https://docs.testomat.io/advanced/ai-powered-features/ai-for-tests) |
+| **Runs** and **Plans** pages | Summarize a run, describe a run or plan, group failures, explain a failed test, status reports | [AI for Runs and Plans](https://docs.testomat.io/advanced/ai-powered-features/ai-for-runs) |
+| **Requirements** page | Summarize a requirement, find edge cases, create suites and tests, check coverage | [AI for Requirements](https://docs.testomat.io/advanced/ai-powered-features/ai-requirements) |
+| The whole project | Run AI agents that analyze, label, or rewrite many tests at once | [AI Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents) |
+| **Insights** | Read saved AI reports and export them as PDF | [AI Insights](https://docs.testomat.io/advanced/ai-powered-features/ai-insights) |
+
+## Work with the AI Window
+
+Every AI feature shows its result in the same window. You're always in control: your tests, suites, plans, and runs don't change until you click the save button.
+
+| To | Do this |
+| --- | --- |
+| Copy the result | Click the copy button under the result. |
+| Get a new version | Click **Regenerate** (↻) under the result. |
+| Ask for changes | Type what to change in the **Follow up** field, for example "Make it shorter", and click **Follow Up**. You can also dictate, see [Voice Mode](https://docs.testomat.io/advanced/ai-powered-features/voice-mode). |
+| Edit the text yourself | Click **Edit**, change the text, and then click **Close Edit**. |
+| Compare with the current text | Click **Show Diff**. The button appears when the item already has a description. |
+| Save the result | Click the save button, for example **Save as Description** or **Update Test Description**. |
+
+![The AI window with the Regenerate button, the Follow up field, and the Save as Description and Close Edit buttons](./images/generate-plan-description-regenerate.png)
+
+If nothing has changed since the last time, the window shows the saved result. To get a fresh one, click **Refresh the response** in the message at the top.
+
+## All AI Articles
 
 <DirectoryLinks directory="advanced/ai-powered-features" />

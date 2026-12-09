@@ -1,0 +1,62 @@
+---
+title: Overview
+description: Everything you do on the Plans page in Testomat.io - plan types, creating a plan and choosing its tests, launching runs from a plan, and finding and managing plans.
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import plansOverview from "./images/plans-overview.mp4"
+
+<video width="960" autoplay muted playsinline controls>
+  <source src={plansOverview} type="video/mp4" />
+</video>
+
+A test plan is a saved set of tests, for example **Regression** or **Smoke**. You choose the tests once, and then launch runs from the plan again and again. The **Plans** page shows all plans of your project. Every plan is manual, automated, or mixed, depending on the tests it holds and who runs them.
+
+![The three plan types: manual plans run by testers, automated plans run by CI, and mixed plans run by both](./images/overview/plan-types.png)
+
+{/* The headings only feed "On this page"; the cards are what readers click. */}
+<div class="plans-categories">
+<CardGrid>
+
+## Create Plans
+
+<LinkCard title="Create Plans" description="Pick a plan type, create a plan, and choose its tests with collections and filters." href="/project/plans/plan-types" />
+
+## Run Plans
+
+<LinkCard title="Run Plans" description="Open a plan, check its tests, let AI describe it, and launch runs from it." href="/project/plans/view-a-plan" />
+
+## Manage Plans
+
+<LinkCard title="Manage Plans" description="Find plans with tabs and filters, label them, and delete the ones you don't need." href="/project/plans/find-and-filter-plans" />
+
+</CardGrid>
+</div>
+
+<style>{`
+  .plans-categories h2,
+  .plans-categories .sl-heading-wrapper {
+    position: absolute !important;
+    width: 1px; height: 1px; margin: 0; padding: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+`}</style>
+
+{/* "On this page": each category opens its first article instead of scrolling. */}
+<script>{`
+  (function () {
+    var targets = {
+      '#create-plans': '/project/plans/plan-types/',
+      '#run-plans': '/project/plans/view-a-plan/',
+      '#manage-plans': '/project/plans/find-and-filter-plans/'
+    };
+    function relink() {
+      document.querySelectorAll('starlight-toc a, mobile-starlight-toc a').forEach(function (a) {
+        var to = targets[a.getAttribute('href')];
+        if (to) a.setAttribute('href', to);
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', relink);
+    else relink();
+  })();
+`}</script>

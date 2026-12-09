@@ -32,7 +32,7 @@ To create a Company in Testomat.io, follow these steps:
 
 ![Company Created](images/att2_253.png)
 
-Once your Company is created, you can proceed with [Enabling a Subscription](https://docs.testomat.io/management/company/subscriptions/#how-to-enable-subscription).
+Once your Company is created, you can proceed with [Enabling a Subscription](https://docs.testomat.io/management/company/subscriptions/#how-to-start-a-subscription).
 
 ## Company Settings
 
@@ -42,7 +42,7 @@ The **'Company Settings'** section allows owners to manage company-specific conf
 
 :::note
 
-Only users with **’Owner’** role have permission to update the company name. If you do not have the necessary access, please contact your company administrator. For more details on roles, you can find information here: [Roles within a company](https://docs.testomat.io/management/company/#roles-within-a-company)
+Only users with **’Owner’** role have permission to update the company name. If you do not have the necessary access, please contact your company administrator. For more details on roles, you can find information here: [Roles within a company](https://docs.testomat.io/management/company/users-and-permissions/#roles-within-a-company)
 
 :::
 

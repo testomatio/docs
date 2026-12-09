@@ -53,7 +53,7 @@ This `When` line does two things at once, so no other scenario can reuse it.
 
 :::note
 
-Read more about the agents on the [AI-Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents) page.
+Read more about the agents on the [AI Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents) page.
 
 :::
 
@@ -152,5 +152,5 @@ See [Import Tests From Cucumber](https://docs.testomat.io/project/import-export/
 ## Next Steps
 
 - [Classical vs BDD](https://docs.testomat.io/project/tests/classical-vs-bdd)
-- [BDD Test Case Editor](https://docs.testomat.io/project/tests/bdd-test-case-editor#bdd-editor)
-- [AI-Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents)
+- [BDD Test Case Editor](https://docs.testomat.io/project/tests/bdd-test-case-editor)
+- [AI Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents)

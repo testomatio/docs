@@ -289,7 +289,7 @@ You can attach execution logs, HTML reports, screenshots, videos, generated file
 
 :::note
 
-S3 is only required for artifacts. Your test results - tests, statuses, and steps - sync to Testomat.io without it. Read more about [Artifacts](https://docs.testomat.io/usage/artifacts/).
+S3 is only required for artifacts. Your test results - tests, statuses, and steps - sync to Testomat.io without it. Read more about [Artifacts](https://docs.testomat.io/test-reporting/artifacts).
 
 :::
 
@@ -391,7 +391,7 @@ Your pipeline now automatically reports every run to Testomat.io.
 * For more frameworks setup, see [Testomat.io Java Reporter](Testomat.io).
 * Spot unstable and slow tests across your runs in[ Analytics](https://docs.testomat.io/project/analytics/).
 * Group the tests that run together with[ Test Plans](https://docs.testomat.io/project/plans/).
-* Get failures explained from your logs with[ AI-Powered Features](https://docs.testomat.io/advanced/ai-powered-features/ai-powered-features/).
+* Get failures explained from your logs with [Explain a Failed Test](https://docs.testomat.io/advanced/ai-powered-features/ai-for-runs/#explain-a-failed-test).
 
 ## Related repositories
 

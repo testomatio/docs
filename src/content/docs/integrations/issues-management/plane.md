@@ -120,7 +120,7 @@ When you need the latest version right away, refresh that requirement by hand:
 3. Click the (`...`) menu.
 4. Select **Refresh Requirement**.
 
-For everything requirements can do once they are in, see [AI-Requirements](https://docs.testomat.io/advanced/ai-powered-features/ai-requirements).
+For everything requirements can do once they are in, see [Requirements](https://docs.testomat.io/project/requirements) and [AI for Requirements](https://docs.testomat.io/advanced/ai-powered-features/ai-requirements).
 
 ## If This Doesn't Work
 
@@ -134,4 +134,4 @@ For everything requirements can do once they are in, see [AI-Requirements](https
 
 - [Issues Management Systems](https://docs.testomat.io/integrations/issues-management)
 - [Defects](https://docs.testomat.io/project/defects)
-- [AI-Requirements](https://docs.testomat.io/advanced/ai-powered-features/ai-requirements)
+- [Requirements](https://docs.testomat.io/project/requirements)

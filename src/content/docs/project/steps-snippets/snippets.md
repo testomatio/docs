@@ -1,68 +1,54 @@
 ---
 title: Snippets
-description: A snippet - is a piece of text or collection of steps that can be used as autocompletion during creating tests. This can be used for any part of a test case. 
+description: Save several steps or a block of text as a Testomat.io snippet, find it on the Snippets tab, and insert it into a test or suite.
 type: article
 url: https://docs.testomat.io/project/steps-snippets/snippets
 head:
   - tag: meta
     attrs:
       name: keywords
-      content: Testomat.io, Snippets, Test Management, QA Tools
+      content: snippets, create snippet, insert snippet, reusable steps, test data, Autocomplete Snippets, Option + Space, Ctrl + Space, Testomat.io
 ---
 
-A snippet - is a piece of text or collection of steps that can be used as autocompletion during creating tests. This can be used for any part of a test case. 
+A snippet is a ready-made block of steps that you save once and add to any test with one shortcut.
 
-When a new test case or suite needs to be created, you can simply call a previously created snippets, to add information that you need with one click. This makes test creation faster and simplier.
+For example, many tests start with logging in. Save the three login steps as a snippet, and you add them to each new test in a second instead of typing them again. A snippet can also keep test data, such as a list of test accounts.
 
-As well you can use snippets for creating and managing test data.
+A step is one line. A snippet is several lines that go together.
 
-## How to Create a Snippet
+![One snippet with three login steps added to three tests with the Option + Space shortcut](./images/snippets/snippet-reuse.png)
 
-1. Go to **'Steps'** page.
-2. Click **'+'** icon.
-3. Select **'Snippet'** option from the dropdown.
+## Create a Snippet
 
-![Testomat.io - Snippet](./images/Create_snippet_1.png)
+1. Go to the **Steps** page.
+2. Click **New** at the top right.
+3. Select **Snippet**.
+4. Type a name in **Title**.
+5. Add the steps in **Steps**.
+6. Click **Save**.
 
-4. Enter **'Title'** for snippet.
-5. Add a piecce of text or steps.
-6. Click **'Save'** button.
+![The New menu on the Steps page with Snippet selected](./images/snippets/1-new-snippet-option.png)
 
-![Testomat.io - Snippet](./images/Create_snippet_2.png)
+In **Steps**, type `*` to pick steps from the database, and press **F1** to see all editor commands. The field supports Markdown.
 
-After snippet is created you can use it during your test case creation.
+![The New Snippet panel with the Title, the steps, and the hint about the shortcut](./images/snippets/2-new-snippet-panel.png)
 
-:::note
+The snippet appears on the **Snippets** tab of the **Steps** page. You can open and change it there any time.
 
-You can find your snippets in the relevant section on 'Steps' page and update them at any time.
+## Insert a Snippet into a Test
 
-![Testomat.io - Snippet](./images/Snippet.png)
+1. Open the test or suite in the editor.
+2. Put the cursor where the snippet goes.
+3. Press **Option + Space** on macOS or **Ctrl + Space** on Windows and Linux.
+4. Select the snippet in the list.
 
-:::
+![The suggestion list in the Markdown editor of a test](./images/snippets/3-insert-snippet.png)
 
-## How to Add Snippet to Test Case
+The steps of the snippet appear in the test.
 
-1. Go to **'Tests'** page.
-2. Click **'+Test'** button to add a new test case (or open the one that you want to edit).
+To turn snippet suggestions on or off, use **Autocomplete Snippets** in the editor options. See [Classical Test Case Editor](https://docs.testomat.io/project/tests/classical-test-case-editor#editor-options).
 
-![Testomat.io - Snippet](./images/Create_snippet_3.png)
+## Next Steps
 
-3. Select the Suite.
-4. Click **'Select'** button.
-
-![Testomat.io - Snippet](./images/Create_snippet_4.png)
-
-5. Add test case title.
-6. Click **'Trigger suggestions'** button.
-
-![Testomat.io - Snippet](./images/Create_snippet_5.png)
-
-7. Select the snippet that you want to use from the suggested list.
-
-![Testomat.io - Snippet](./images/Create_snippet_6.png)
-
-The snippet content is successfully added to the test case.
-
-![Testomat.io - Snippet](./images/Create_snippet_7.png)
-
-[![CleanShot 2022-05-27 at 20 15 05@2x](./images/170756914-83b1e618-b039-45f5-b051-7f6fab0821aa.jpg)](https://youtu.be/k8WVtGDiUjs)
+- [Reuse Steps in Tests](https://docs.testomat.io/project/steps-snippets/reuse-steps-in-tests)
+- [Create a Test](https://docs.testomat.io/project/tests/create-a-test)

@@ -75,11 +75,11 @@ Once a custom provider is connected, every AI request runs through it. Testomat.
 
 Requirements are what your tests exist to cover, so the cycle starts here. Link one to your project and AI can generate tests from it.
 
-First, set up the integration for your requirement source. See [Jira](https://docs.testomat.io/integrations/issues-management/jira/#connecting-to-jira-project) or [Confluence](https://docs.testomat.io/integrations/issues-management/confluence) for the steps. Then add the requirement:
+First, set up the integration for your requirement source. See [Jira](https://docs.testomat.io/integrations/issues-management/jira/#how-to-connect-to-jira-project) or [Confluence](https://docs.testomat.io/integrations/issues-management/confluence) for the steps. Then add the requirement:
 
 1. Open the **Requirements** page.
-2. Click **+ New Requirements** or **+ Add Requirement**.
-3. Select your requirement source, for example Jira.
+2. Click **New** at the top right.
+3. Select your requirement source, for example **New Jira requirement**.
 4. Enter the source identifier, such as the **Jira Issue ID**.
 5. Click **Save**.
 
@@ -87,7 +87,7 @@ First, set up the integration for your requirement source. See [Jira](https://do
 
 :::note
 
-You can add a requirement to an ongoing project at any time using the same steps. See [AI-Requirements](https://docs.testomat.io/advanced/ai-powered-features/ai-requirements/) for other sources, including files and plain text.
+You can add a requirement to an ongoing project at any time using the same steps. See [Add Requirements](https://docs.testomat.io/project/requirements/add-requirements) for other sources, including files and plain text.
 
 :::
 
@@ -112,17 +112,17 @@ Nothing is added automatically. You always choose which cases to keep.
 
 ## Generate a test description
 
-A test name tells you what to check, but not how. AI writes the description from the name, or improves the one you already have.
+A test name tells you what to check, but not how. AI writes the description from the name and from descriptions of similar tests.
 
-1. Open a test case.
-2. Click **Suggest Description**.
-3. Review the result, edit it if needed, then save.
+1. Open a test case that has only a title.
+2. On the **Description** tab, click **Suggest Description**.
+3. Review the result, edit it if needed, then click **Update Test Description**.
 
 ![The AI-generated description on a test case](./images/working-with-ai/5-suggest-description.png)
 
 :::note
 
-This works the same way in BDD projects. On the **Scenario description** tab, click **Suggest Description** and AI turns your Given/When/Then steps into a readable overview.
+In BDD projects, **Suggest Description** writes the scenario for you in Given/When/Then format. To improve a test that already has a description, see [AI for Test Descriptions](https://docs.testomat.io/advanced/ai-powered-features/ai-for-tests).
 
 :::
 
@@ -132,7 +132,8 @@ Once your tests have run, AI groups the failures so you read a handful of causes
 
 1. Go to the **Runs** page.
 2. Open a finished automated run.
-3. Click **Clusterize Errors**.
+3. Click the **⋯** button next to **Run Summary**.
+4. Select **Clusterize Errors**.
 
 :::note
 
@@ -159,5 +160,5 @@ Metrics are calculated over a 30-day window unless you specify a different range
 ## Next steps
 
 * Want to expand your AI capabilities? Try setting up [AI Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents/).
-* See every generative feature across suites, tests, and code in [AI-Powered Features](https://docs.testomat.io/advanced/ai-powered-features/ai-powered-features/).
-* Drive your test design from product requirements with [AI-Requirements](https://docs.testomat.io/advanced/ai-powered-features/ai-requirements/).
+* See every generative feature across suites, tests, and code in [AI-Powered Features](https://docs.testomat.io/advanced/ai-powered-features/).
+* Drive your test design from product requirements with [AI for Requirements](https://docs.testomat.io/advanced/ai-powered-features/ai-requirements/).

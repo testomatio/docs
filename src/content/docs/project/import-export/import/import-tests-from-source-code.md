@@ -21,7 +21,7 @@ Importing automated tests into Testomat.io makes your work visible to the whole 
 
 ## Before import
 
-First, you need to have a project. Follow [Start With Testomat.io](https://docs.testomat.io/getting-started/start-from-scratch/#create-project) to create it. Choose the project type - see [Classical vs BDD](https://docs.testomat.io/project/classical_vs_bdd). 
+First, you need to have a project. Follow [Start With Testomat.io](https://docs.testomat.io/getting-started/#create-project) to create it. Choose the project type - see [Classical vs BDD](https://docs.testomat.io/project/tests/classical-vs-bdd). 
 
 This guide covers [Classical projects](https://docs.testomat.io/tutorials/manual-testing-classic). To import a BDD project, see [Import Tests From Cucumber](https://docs.testomat.io/getting-started/import-tests-from-cucumber/#why-do-i-need-to-import-my-tests).
 
@@ -121,6 +121,6 @@ On the **Tests** page, the tagged tests are listed as manual.
 
 ## Next steps
 
-- [Auto-Import](https://docs.testomat.io/project/import-export/auto-import) - re-import on each commit to keep the project in sync with your code.
+- [Auto-Import](https://docs.testomat.io/project/import-export/import/auto-import) - re-import on each commit to keep the project in sync with your code.
 - [Run Report](https://docs.testomat.io/project/runs/run-report) - get detailed reports on each test execution.
 - [Test Plans Overview](https://docs.testomat.io/project/plans) - plan new tests, then automate from there.

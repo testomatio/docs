@@ -63,6 +63,6 @@ If this doesn't work:
 
 ## Next Steps
 
-- [AI-Powered Features](./ai-powered-features.md)
-- [AI-Requirements](./ai-requirements.md)
+- [AI-Powered Features](https://docs.testomat.io/advanced/ai-powered-features/)
+- [AI for Requirements](./ai-requirements.md)
 - [TQL](https://docs.testomat.io/advanced/tql)
