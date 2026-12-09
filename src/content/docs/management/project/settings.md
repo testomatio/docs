@@ -70,9 +70,10 @@ To help manage storage and keep your test runs organized, the system automatical
 
 - By default, all test runs (both archived and unarchived) are stored for **90 days**
 - Only users with **Owner** or **Manager** roles can change the storage period to any value **up to 365 days**
-- Test runs (both archived and unarchived) that exceed the configured storage period are **automatically and permanently deleted** on a daily basis
+- Test runs (both archived and unarchived) that exceed the configured storage period are **automatically archived** on a daily basis
 - Changing the storage period affects the next daily purge according to the new setting
-- Deletion is permanent and irreversible — deleted runs (both archived and unarchived) **cannot be restored**, even via the Pulse page
+- Purged rusn are compressed and moved to the archive, where you can still restore it. Only deleting it from the archive removes it
+- Deletion from archive is permanent and irreversible — deleted archived runs **cannot be restored**, even via the Pulse page
 
 To adjust the storage period:
 
