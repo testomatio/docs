@@ -41,6 +41,6 @@ Each diagram has **SVG** and **PNG** buttons. Click one to download the picture 
 
 ## Next Steps
 
-- [AI-Powered Features](https://docs.testomat.io/advanced/ai-powered-features/ai-powered-features)
+- [AI-Powered Features](https://docs.testomat.io/advanced/ai-powered-features/)
 - [Living Documentation](https://docs.testomat.io/advanced/living-doc)
 - [Create a Test](https://docs.testomat.io/project/tests/create-a-test)

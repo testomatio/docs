@@ -40,13 +40,13 @@ To raise one from the Defects page:
 1.  Click **New**.
 2.  Enter the title, description, and severity.
 3.  Link the tests and milestones you want on the same form.
-4.  Click **Create**.
+4.  Click **Create Defect**.
 
 The **New** button creates a real issue in your tracker, filed as a **Bug** with the priority mapped across. 
 
 ![The New defect form](./images/3-new-defect.png)
 
-To prefill the title and description, set up a [defect template](https://docs.testomat.io/management/project/templates/#applying-templates-to-defects) first.
+To prefill the title and description, set up a [defect template](https://docs.testomat.io/management/project/templates/#applying-templates-to-defects) first. When you raise a defect from a failed test, AI can also write the bug description for you, see [Generate a Bug Description](https://docs.testomat.io/advanced/ai-powered-features/ai-for-runs/#generate-a-bug-description).
 
 ## Detached defects
 

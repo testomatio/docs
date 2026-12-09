@@ -45,7 +45,7 @@ You will use both in this tutorial: a General token to fetch, a Project token to
 
 ## Get an Access Token
 
-Learn more: [Access Tokens](https://docs.testomat.io/advanced/api-access/#access-tokens-overview).
+Learn more: [Access Tokens](https://docs.testomat.io/advanced/api-access/#access-tokens).
 
 To get your tokens:
 
@@ -59,7 +59,7 @@ Treat tokens like passwords. Keep them out of your code and commits, and store t
 
 ## Authenticate
 
-Learn more: [API Reference](https://docs.testomat.io/advanced/api-access/#api-reference).
+Learn more: [API Reference](https://docs.testomat.io/advanced/api-access/#public-api-v2).
 
 The API uses a short-lived JWT. You trade your General token for a JWT once, then send that JWT on every read request.
 
@@ -107,7 +107,7 @@ Repeat for each child suite to rebuild the whole tree. Replace &lt;project&gt; w
 
 ## Create a Run
 
-Learn more: [Reporting API](https://docs.testomat.io/advanced/api-access/#importing-and-reporting-with-project-token).
+Learn more: [Reporting API](https://docs.testomat.io/advanced/api-access/#importing-and-reporting).
 
 To create and report runs, use the Reporting API with your Project token, passed as api_key. For example, if you need to create runs outside the Testomat.io app. Creating a run returns a unique run ID that you report results to.
 
@@ -154,7 +154,7 @@ npx -y @testomatio/mcp@latest --token <PROJECT_TOKEN> --project <PROJECT_ID>
 
 ## Next Steps
 
-* See every endpoint, parameter, and schema in the [API Reference](https://docs.testomat.io/advanced/api-access/#api-reference).
+* See every endpoint, parameter, and schema in the [API Reference](https://docs.testomat.io/advanced/api-access/#public-api-v2).
 * Reporting from a test framework instead of raw requests? See the [Testomat.io Reporter](https://docs.testomat.io/test-reporting/reporter/#_top).
 * Want to filter results precisely? Learn the query language in [TQL](https://docs.testomat.io/advanced/tql/#_top).
 * Not sure where to find your credentials? See [How do I get the project ID and API token?](https://knowledge.testomat.io/api/get-project-id-api-token/)

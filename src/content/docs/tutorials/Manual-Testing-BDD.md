@@ -79,7 +79,7 @@ Some steps appear in many scenarios, such as "Given I am on the login page." Ins
 
 Reusing steps keeps your scenarios consistent and saves time. When a shared step changes, you update it in one place.
 
-See [Shared Steps](https://docs.testomat.io/project/steps-snippets/steps/#how-to-reuse-steps-from-steps-database) for the full picture.
+See [Reuse Steps in Tests](https://docs.testomat.io/project/steps-snippets/reuse-steps-in-tests) for the full picture.
 
 ## Run the scenario manually
 

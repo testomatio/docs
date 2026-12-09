@@ -1,181 +1,71 @@
 ---
-title: Steps Database
-description: Learn how to utilize the Steps Database in Testomat.io to store, reuse, and auto-complete test steps across projects. This guide covers creating, editing, renaming steps, and using snippets for efficient test writing. Save time and maintain consistency by leveraging the Steps Database during test creation, including both classical and BDD-style tests.
+title: Add Steps
+description: Add reusable steps to the Testomat.io Steps Database - on the Steps page, with a context in the New Step panel, or from the steps you write in Classical and BDD tests.
 type: article
 url: https://docs.testomat.io/project/steps-snippets/steps
-head:  
+head:
   - tag: meta
     attrs:
       name: keywords
-      content: Testomat.io, Steps Database, test steps, step reuse, test management, BDD tests, classical tests, test automation, QA tools, step autocompletion
+      content: steps database, add step, new step, reusable steps, step placeholders, step context, BDD steps, Testomat.io
 ---
 
-Testomat.io offers functionality for test steps re-using and autocompletion. This feature helps you save time during test cases creation and make the process faster.
+The Steps Database keeps all reusable steps of your project. Every step in it shows up as a suggestion when you write a test, so you type it once and reuse it everywhere. 
 
-## How to Add a New Step to the Steps Database
+![Four ways to add a step: on the Steps page, from the New menu, from a Classical test, and from a BDD scenario](./images/add-steps/add-steps-ways.png)
 
-There are few ways to create steps in the **Steps Database** from the **'Steps'** page:
+You can add a step in four ways:
 
-**Option 1**
+| Where | How | Good for |
+| --- | --- | --- |
+| **Steps** page | Type a step in the **New Step** field and click **Create** | Adding one line quickly |
+| **New** menu | Select **Step** and add a context | Telling your team where the step fits |
+| Classical test | Write the steps under the `## Steps` heading and save the test | Filling the database while you write tests |
+| BDD scenario | Save the scenario, and its steps are added on their own | BDD projects, with no extra work |
 
-1. Open **'Steps'** page.
-2. Enter the step into the empty field.
-3. Click **'Create'** button.
+## Add a Step Quickly
 
-![Testomat.io - Add Steps](./images/Add_step_1.png)
+1. Go to the **Steps** page.
+2. Scroll to the end of the list.
+3. Type the step in the **New Step** field.
+4. Click **Create**.
 
-**Option 2**
+![The New Step field and the Create button at the end of the steps list](./images/add-steps/1-quick-create-step.png)
 
-1. Open **'Steps'** page.
-2. Сlick **'Plus'** button.
-3. Select **'Step'** option from the dropdown list to add context to the step.
+## Add a Step with a Context
 
-![Testomat.io - Add Steps](./images/Add_step_2.png)
+A context tells your team where the step fits. Testomat.io shows it next to the step in suggestions.
 
-After the **'New Step'** screen is displayed:
+1. Go to the **Steps** page.
+2. Click **New** at the top right.
+3. Select **Step**.
+4. Type the step in the **Step** field.
+5. Optional: describe where to use the step in the field below.
+6. Click **Save**.
 
-4. Add the step.
-5. Add a step description to describe in which context this step can be used (optional).
-6. Click **'Save'** button.
+![The New menu with Step and Snippet](./images/add-steps/2-new-step-snippet-options.png)
 
-![Testomat.io - Add context to the step](./images/Add_step_3.png)
+The **Step** field is required, so **Save** stays inactive until you type the step. The panel also has tips on writing good steps:
 
-The new step has been created!
+- Leave out **Given**, **When**, and **Then**, so the step fits any of them.
+- Use `< >` for values that change, for example `I enter <name> into the system`.
+- Reuse a step before you create a new one.
 
-![Testomat.io - New step created](./images/Add_step_4.png)
+![The New Step panel with the Step field, the tips on writing good steps, and the context field](./images/add-steps/3-new-step-form.png)
 
-:::note
+## Add Steps from Your Tests
 
-You can create Steps for **BDD Projects** in the same way as for Classical Projects, following the same rules.
+You don't have to fill the database by hand. Testomat.io adds steps from your tests when you save them:
 
-![Testomat.io - New step created](./images/Add_BDD_step_1.png)
+| Project type | Testomat.io adds |
+| --- | --- |
+| Classical | Each list item under the `## Steps` heading, written with `*` or `1.` |
+| BDD | Each step of a scenario or feature file |
 
-:::
+To learn how to write steps in a test, see [Test Steps and Expected Results](https://docs.testomat.io/project/tests/test-steps-and-expected-results).
 
-## How to Add a New Step in Editor for Classical Tests
+## Next Steps
 
-Create your steps while writing your classical tests! Testomat.io Editor gives the ability to save your test description as steps directly to the **Steps Database**.
-
-Open Test Case Editor and create new steps by starting the line with the asterisk sign `*` or a numbered list (e.g., `1.`).
-
-![Testomat.io - Add Steps](./images/Add_step_5.png)
-
-Save the test, and the new steps will be added in the Database.
-
-![Testomat.io - Add Steps](./images/Add_step_6.png)
-
-:::note
-
-Only steps created in the Test Editor using `*` or `number list` under a step header (e.g., `## Steps`) will be created/saved in the **Steps Database**.
-
-:::
-
-:::note
-
-If your recently added steps are not displaying in the autocomplete list, you need to refresh steps in the **Steps Database** to see them. To do this:
-
-Open **'Steps'** page (1) -> Click **'Extra menu'** button (2) -> Select **'Refresh Steps'** option (3).
-
-![Testomat.io - Refresh Steps](./images/Refresh_Steps.png)
-
-:::
-
-## How to Reuse Steps from Steps Database
-
-Testomat.io recommends reusing steps instead of creating new ones.
-
-Next time you need to use the same step, start typing the step inside the Editor. Use the asterisk sign `*` for an unordered list or number with dot (e.g., `1.`) for an ordered list. The Editor will display the autocomplete list with matching steps.
-**Select** the step from the autocomplete list to add it to your test case.
-
-![Testomat.io - Re-use Steps](./images/Reuse_step_1.png)
-
-You can also use the **'Add Steps (ordered)'** or **'Add Steps (unordered)'** buttons in the Editor panel to trigger the autocomplete list with all available steps.
-
-![Testomat.io - Re-use Steps](./images/Reuse_step_2.png)
-
-:::note
-
-When you use the **'Add Steps (ordered)'** or **'Add Steps (unordered)'** buttons the **'## Steps'** header will be added automatically if it wasn't previously added manually or via a template.
-
-:::
-
-## How to Add a New Step in Editor for BDD Tests
-
-The Testomat.io BDD Editor automatically creates steps and adds them to the Steps Database once a Scenario or Feature File is saved. You do not need to add BDD steps separately.
-
-![Testomat.io - Steps in BDD](./images/BDD_Steps_1.png)
-
-:::note
-
-Don't include Given/When/Then in a step. Each step can be used in any of these contexts.
-
-:::
-
-![Testomat.io - Steps in BDD](./images/BDD_Steps_2.png)
-
-## How To Rename A Step
-
-You may need to update existing steps to suit new project requirements. You can rename required steps on the **'Steps'** page. This action automatically updates all tests containing changed step, so you do not need to change each test individually.
-
-1. Open **'Steps'** page.
-2. Click on the Step you want to update.
-3. Click **'Edit'** button in the displayed window.
-
-![Testomat.io - Steps Update](./images/Update_Steps_1.png)
-
-4. Update the Step's name.
-5. Click **'Save'** button.
-
-![Testomat.io - Steps Update](./images/Update_Steps_2.png)
-
-6. Confirm the action on the displayed pop-up.
-
-![Testomat.io - Steps Update](./images/Update_Steps_3.png)
-
-7. Check description for related Test Cases after the Step is renamed.
-
-![Testomat.io - Steps Update](./images/Update_Steps_4.png)
-
-[![Testomat.io - Steps](./images/170752475-7899459d-0533-45b4-904e-1f88e9f61c2c.jpg)](https://youtu.be/z5C3GYtl_HU)
-
-## How to Merge Steps
-
-There might be a situation when there are a few similar steps in the Steps Database. You can use **'Merge'** feature to unite them into one step, to keep your tests clean. This feature is available for **Classical** and **BDD** projects.
-
-1. Open **'Steps'** page.
-2. Enable **'Multi-select'**.
-3. Select the Steps you want to merge.
-4. Select **'Merge'** option from the bottom menu panel.
-
-![Testomat.io - Merge Steps](./images/Merge_Steps_1.png)
-
-5. Enter the Step that you want to keep (the first step will be pre-selected by default, but you can change it manually based on your needs).
-6. Click **'Merge'** button.
-
-![Testomat.io - Merge Steps](./images/Merge_Steps_2.png)
-
-:::note
-
-After your steps are **Merged**, the description of all tests where these steps are used will be updated.
-
-:::
-
-![Testomat.io - Merge Steps](./images/Merge_Steps_3.png)
-
-## How to Delete Unused Steps
-
-It might be the case when you deleted some test cases, and now some steps are unnecessary. To keep your **Steps Database** clean, you can delete unused steps.
-
-1. Open **'Steps'** page.
-2. Click **'Extra menu'** button.
-3. Select **'Delete Unused Steps'** option.
-
-![Testomat.io - Delete Unused Steps](./images/Delete_Steps_1.png)
-
-4. Confirm action on the displayed menu.
-
-![Testomat.io - Delete Unused Steps](./images/Delete_Steps_2.png)
-
-All unused Steps deleted from **Steps Database**.
-
-![Testomat.io - Delete Unused Steps](./images/Delete_Steps_3.png)
+- [Reuse Steps in Tests](https://docs.testomat.io/project/steps-snippets/reuse-steps-in-tests)
+- [Edit, Merge, and Delete Steps](https://docs.testomat.io/project/steps-snippets/edit-merge-and-delete-steps)
+- [Snippets](https://docs.testomat.io/project/steps-snippets/snippets)

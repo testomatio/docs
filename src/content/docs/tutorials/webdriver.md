@@ -202,4 +202,4 @@ npx @testomatio/reporter run 'npx wdio [wdio.conf.js](wdio.conf.js)'
 * For more details, refer to the[ WebdriverIO guide](https://github.com/testomatio/reporter/blob/2.x/docs/frameworks.md#webdriverio).
 * Run your WebdriverIO tests on every commit — see [Continuous Integration](https://docs.testomat.io/integrations/continuous-integration/).
 * Spot unstable and slow tests across your runs in [Analytics](https://docs.testomat.io/project/analytics/).
-* Get failures explained from your logs with [AI-Powered Features](https://docs.testomat.io/advanced/ai-powered-features/ai-powered-features/).
+* Get failures explained from your logs with [Explain a Failed Test](https://docs.testomat.io/advanced/ai-powered-features/ai-for-runs/#explain-a-failed-test).

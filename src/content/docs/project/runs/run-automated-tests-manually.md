@@ -29,7 +29,7 @@ The run opens with your automated tests. Set their results the same way as for m
 
 ## Run from a Test Plan
 
-If you check the same automated tests by hand often, save them in a plan. Turn on **Run Automated as Manual** in a manual plan, and every run of that plan includes them. See [Add Automated Tests as Manual](https://docs.testomat.io/project/plans/#add-automated-tests-as-manual).
+If you check the same automated tests by hand often, save them in a plan. Turn on **Run Automated as Manual** in a manual plan, and every run of that plan includes them. See [Add Automated Tests to a Manual Plan](https://docs.testomat.io/project/plans/plan-types#add-automated-tests-to-a-manual-plan).
 
 ## Add to a Run in Progress
 

@@ -1,7 +1,72 @@
 ---
 title: Overview
+description: The Steps page in Testomat.io keeps reusable steps and snippets for your project. Add steps, reuse them in tests, keep the list clean, and save groups of steps as snippets.
 ---
 
-import DirectoryLinks from '/src/components/DirectoryLinks.astro';
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import stepsOverview from "./images/steps-overview.mp4"
 
-<DirectoryLinks directory="project/steps-snippets" />
+<video width="960" autoplay muted playsinline controls>
+  <source src={stepsOverview} type="video/mp4" />
+</video>
+
+The **Steps** page keeps the reusable parts of your tests. You write a step once, and then pick it in every test that needs it.
+
+| Tab | What it keeps |
+| --- | --- |
+| **Steps** | Reusable lines of a test, for example `Open the login page.` Each step shows how many tests use it |
+| **Snippets** | Several steps saved together, for example the login steps that start many tests |
+
+![A step written once goes into the Steps Database and is reused by every test](../tests/images/test-steps/steps-database.png)
+
+{/* The headings only feed "On this page"; the cards are what readers click. */}
+<div class="steps-categories">
+<CardGrid>
+
+## Add Steps
+
+<LinkCard title="Add Steps" description="Add a step on the Steps page, or let Testomat.io save it from your tests." href="/project/steps-snippets/steps" />
+
+## Reuse Steps
+
+<LinkCard title="Reuse Steps" description="Pick an existing step from the suggestions when you write a test." href="/project/steps-snippets/reuse-steps-in-tests" />
+
+## Edit and Clean Up Steps
+
+<LinkCard title="Edit and Clean Up Steps" description="Find, edit, merge, and delete steps to keep the list clean." href="/project/steps-snippets/edit-merge-and-delete-steps" />
+
+## Snippets
+
+<LinkCard title="Snippets" description="Save several steps as one snippet and insert it into tests." href="/project/steps-snippets/snippets" />
+
+</CardGrid>
+</div>
+
+<style>{`
+  .steps-categories h2,
+  .steps-categories .sl-heading-wrapper {
+    position: absolute !important;
+    width: 1px; height: 1px; margin: 0; padding: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+`}</style>
+
+{/* "On this page": each category opens its article instead of scrolling. */}
+<script>{`
+  (function () {
+    var targets = {
+      '#add-steps': '/project/steps-snippets/steps/',
+      '#reuse-steps': '/project/steps-snippets/reuse-steps-in-tests/',
+      '#edit-and-clean-up-steps': '/project/steps-snippets/edit-merge-and-delete-steps/',
+      '#snippets': '/project/steps-snippets/snippets/'
+    };
+    function relink() {
+      document.querySelectorAll('starlight-toc a, mobile-starlight-toc a').forEach(function (a) {
+        var to = targets[a.getAttribute('href')];
+        if (to) a.setAttribute('href', to);
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', relink);
+    else relink();
+  })();
+`}</script>

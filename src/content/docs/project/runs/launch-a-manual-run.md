@@ -33,7 +33,7 @@ The **Select tests** tab opens first. You use one tab at a time.
 
 | Tab | What goes into the run |
 | --- | --- |
-| **Select tests** | Tests you pick from the tree, with search, filters, and collections. See [Test collections](https://docs.testomat.io/project/plans/#how-to-work-with-test-collections). |
+| **Select tests** | Tests you pick from the tree, with search, filters, and collections. See [Select Tests with Collections](https://docs.testomat.io/project/plans/select-tests-with-collections). |
 | **Test plan** | The tests from one or several plans. You can also create a new plan here. |
 | **All tests** | Every manual test in the project. |
 | **Without tests** | Nothing yet. You add tests to the run later. |
@@ -50,7 +50,7 @@ Every setting is optional. Fill in only what helps your team.
 | **Title** | Names the run. Without a title, the run is named by date and time. |
 | **Rungroup** | Puts the run into a RunGroup, for example a sprint or a release. See [Add Runs to a RunGroup](https://docs.testomat.io/project/runs/add-runs-to-a-rungroup). |
 | **Set environment for execution** | Sets one or more environments. See [Run Tests in Multiple Environments](https://docs.testomat.io/project/runs/run-tests-in-multiple-environments). |
-| **Description** | Adds context for the testers. |
+| **Description** | Adds context for the testers. After the launch, AI can write it for you. See [Generate a Run Description](https://docs.testomat.io/advanced/ai-powered-features/ai-for-runs/#generate-a-run-description). |
 | **Run as checklist** | Hides test descriptions. See [Run Tests as a Checklist](#run-tests-as-a-checklist). |
 
 ## Save the Run for Later

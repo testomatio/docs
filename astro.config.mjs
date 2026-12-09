@@ -249,7 +249,41 @@ export default defineConfig({
 							label: 'Plans',
 							collapsed: true,
 							items: [
-								{ label: 'Plans', link: '/project/plans', },
+								{ label: 'Overview', link: '/project/plans' },
+								{
+									label: 'Create Plans',
+									collapsed: true,
+									items: [
+										{ label: 'Plan Types', link: '/project/plans/plan-types' },
+										{ label: 'Create a Plan', link: '/project/plans/create-a-plan' },
+										{ label: 'Select Tests with Collections', link: '/project/plans/select-tests-with-collections' },
+									],
+								},
+								{
+									label: 'Run Plans',
+									collapsed: true,
+									items: [
+										{ label: 'View a Plan', link: '/project/plans/view-a-plan' },
+										{ label: 'Launch a Run from a Plan', link: '/project/plans/launch-a-run-from-a-plan' },
+									],
+								},
+								{
+									label: 'Manage Plans',
+									collapsed: true,
+									items: [
+										{ label: 'Find and Filter Plans', link: '/project/plans/find-and-filter-plans' },
+										{ label: 'Manage Plans', link: '/project/plans/manage-plans' },
+									],
+								},
+							],
+						},
+						{
+							label: 'Requirements',
+							collapsed: true,
+							items: [
+								{ label: 'Requirements', link: '/project/requirements' },
+								{ label: 'Add Requirements', link: '/project/requirements/add-requirements' },
+								{ label: 'Link and Manage Requirements', link: '/project/requirements/link-and-manage-requirements' },
 							],
 						},
 						{
@@ -265,7 +299,9 @@ export default defineConfig({
 							collapsed: true,
 							items: [
 								{ label: 'Overview', link: '/project/steps-snippets' },
-								{ label: 'Steps', link: '/project/steps-snippets/steps' },
+								{ label: 'Add Steps', link: '/project/steps-snippets/steps' },
+								{ label: 'Reuse Steps in Tests', link: '/project/steps-snippets/reuse-steps-in-tests' },
+								{ label: 'Edit, Merge, and Delete Steps', link: '/project/steps-snippets/edit-merge-and-delete-steps' },
 								{ label: 'Snippets', link: '/project/steps-snippets/snippets' },
 							],
 						},
@@ -475,9 +511,12 @@ export default defineConfig({
 							collapsed: true,
 							items: [
 								{ label: 'Overview', link: '/advanced/ai-powered-features' },
-								{ label: 'AI-Powered Features', link: '/advanced/ai-powered-features/ai-powered-features' },
-								{ label: 'AI-Requirements', link: '/advanced/ai-powered-features/ai-requirements' },
-								{ label: 'AI-Agents', link: '/advanced/ai-powered-features/ai-agents' },
+								{ label: 'AI for Suites and Folders', link: '/advanced/ai-powered-features/ai-for-suites' },
+								{ label: 'AI for Test Descriptions', link: '/advanced/ai-powered-features/ai-for-tests' },
+								{ label: 'AI for Runs and Plans', link: '/advanced/ai-powered-features/ai-for-runs' },
+								{ label: 'AI for Requirements', link: '/advanced/ai-powered-features/ai-requirements' },
+								{ label: 'AI Agents', link: '/advanced/ai-powered-features/ai-agents' },
+								{ label: 'AI Insights', link: '/advanced/ai-powered-features/ai-insights' },
 								{ label: 'AI Skills', link: '/advanced/ai-powered-features/ai-skills' },
 								{ label: 'Voice Mode', link: '/advanced/ai-powered-features/voice-mode' },
 							],

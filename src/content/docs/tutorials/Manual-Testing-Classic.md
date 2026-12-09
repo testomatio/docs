@@ -90,7 +90,7 @@ The Classical editor uses a block-based layout, so it is easy to add an expected
 
 It is still fully Markdown-compatible. Keep steps short and clear, one action per line.
 
-For everything the editor can do, see the [Editor](https://docs.testomat.io/project/tests/classical-test-case-editor/#test-editor-overview).
+For everything the editor can do, see the [Editor](https://docs.testomat.io/project/tests/classical-test-case-editor/#test-editor).
 
 ### Bulk-create Tests
 

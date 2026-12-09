@@ -86,7 +86,7 @@ Another way to create suite:
 4. Click **'+ Suite'** to create a test suite, or optionally
 5. Click **'Folder'** to create a folder for grouping suites.
 
-![create new suite/folder](./images/suite%202.png)
+![create new suite/folder](./images/suite-2.png)
 
 :::note
 
@@ -155,7 +155,7 @@ From the ‘Runs’ page - the classic way to create and manage full runs with c
 
 :::note
 
-Before tests execution, you can specify the run [environment options](https://docs.testomat.io/getting-started/running-tests-manually/#multi-environment-tests).
+Before tests execution, you can specify the run [environment options](https://docs.testomat.io/project/runs/run-tests-in-multiple-environments).
 
 You can also toggle the **Run Automated as Manual** switch to select the result of automated tests manually.
 
@@ -268,7 +268,7 @@ Additional features include a failure board, label, and tag statistics for bette
 
 ## Explore more features
 
-Learn more: [AI-Powered Features](https://docs.testomat.io/advanced/ai-powered-features/ai-powered-features/) and [Issues Management Systems](https://docs.testomat.io/integrations/issues-management/).
+Learn more: [AI-Powered Features](https://docs.testomat.io/advanced/ai-powered-features/) and [Issues Management Systems](https://docs.testomat.io/integrations/issues-management/).
 
 Once you’re comfortable with the core workflow, you can start using advanced features to help you with your QA process. 
 

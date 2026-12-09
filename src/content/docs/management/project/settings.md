@@ -62,7 +62,7 @@ In addition, when **’Administration’** mode is activated, you can:
 ![Archive_Project](./images/att4_238.png)
 
 If you don’t see **’Administration’** mode, please note that this option is available only to users with **Manager** or **Owner** roles at the company level.
-For more details on **’How to Manage Company Roles’**, please explore here <a href="https://docs.testomat.io/management/company/#how-to-manage-company-team-members">Manage Company Roles</a>
+For more details on **’How to Manage Company Roles’**, please explore here <a href="https://docs.testomat.io/management/company/users-and-permissions/#how-to-manage-team-members-on-company-level">Manage Company Roles</a>
 
 ## Purge Old Runs
 

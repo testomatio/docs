@@ -22,7 +22,7 @@ The RunGroup report shows how a whole sprint, release, or build went. To open it
 
 Archived runs don't count toward the result. To see them, click the archived counter. It opens the **Groups Archive**.
 
-With AI features turned on in **Company Settings**, you can also click **Rungroup Statistic Report**. See [RunGroup Statistic Report](https://docs.testomat.io/advanced/ai-powered-features/ai-powered-features/#rungroup-statistic-report).
+With AI features turned on in **Company Settings**, you can also click **Rungroup Statistic Report**. See [Rungroup Statistic Report](https://docs.testomat.io/advanced/ai-powered-features/ai-for-runs/#rungroup-statistic-report).
 
 ## Combined Report
 

@@ -77,7 +77,7 @@ You cannot add Gherkin tests to a Classical project. Some things can break:
 
 :::note
 
-Moving a Classical project to BDD is a separate operation, not a setting. See [AI-Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents).
+Moving a Classical project to BDD is a separate operation, not a setting. See [AI Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents).
 
 :::
 
@@ -85,4 +85,4 @@ Moving a Classical project to BDD is a separate operation, not a setting. See [A
 
 - [Classical Test Case Editor](https://docs.testomat.io/project/tests/classical-test-case-editor)
 - [BDD Test Case Editor](https://docs.testomat.io/project/tests/bdd-test-case-editor)
-- [AI-Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents)
+- [AI Agents](https://docs.testomat.io/advanced/ai-powered-features/ai-agents)
