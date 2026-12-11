@@ -54,7 +54,14 @@ Purge moves up to 20,000 runs from one RunGroup to the archive. If the group has
 
 ## Automatic Purge
 
-By default, runs older than 90 days, archived or not, are purged every day in the same way: they move to the archive with a **purged** badge. Nothing is deleted for good without you.
+Every day, finished runs older than the set period are purged in the same way: they move to the archive with a **purged** badge. Runs that you archived yourself are skipped.
+
+| Plan | Default period | Maximum period |
+| --- | --- | --- |
+| Paid plans | 90 days | 365 days |
+| Free plan | 60 days | 60 days |
+
+The archive has no time limit, so nothing is deleted for good without you.
 
 To change the period:
 
