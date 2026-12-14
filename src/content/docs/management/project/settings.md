@@ -1,5 +1,5 @@
 ---
-title: Project setup and management
+title: Project Setup and Management
 description: Discover how to manage project settings in Testomat.io, including configuring the project timezone for teams across different regions. This guide outlines step-by-step instructions to adjust settings for accurate time synchronization and project administration.
 type: article
 url: https://docs.testomat.io/management/project/settings
@@ -10,79 +10,88 @@ head:
       content: Testomat.io, project settings, timezone configuration, project management, test management tools, team collaboration, software testing, administration
 ---
 
-## Project Timezone
+Manage your project in one place: set its timezone, change the testing framework, archive or delete it, and choose how long runs stay on the **Runs** page.
 
-If you have a multi-national team and everyone is working in different parts of the world, you need to avoid time mismatches. All your actions in the project will be displayed at UTC+00:00 by default. So you need to specify the project time manually.
+## Open Administration Mode
 
-To do this, follow these steps:
+Most project settings are locked until you turn on **Administration** mode.
 
-1. Click on **Settings** in the sidebar
-2. Click the **Project** button
-3. Active **Administration** mode
+1. Click **Settings** in the sidebar.
+2. Click **Project**.
+3. Click **Administration** and confirm.
 
-![Testomatio.io - Project Settings](./images/New_0XUPKOcb_2024-10-05.png)
+![The Project settings page with the Administration button](./images/settings-administration.png)
 
-4. Select the required time in the **Timezone** field
-5. Click the **Update** button to save changes
+:::note
 
-![Testomatio.io - Project Timezone](./images/New_0oOC4blY_2024-10-07.png)
+The **Administration** button is available to users with the **Owner** or **Manager** role. See [Manage Company Roles](https://docs.testomat.io/management/company/users-and-permissions/#how-to-manage-team-members-on-company-level).
 
-## Project Testing Framework & Language
+:::
 
-A testing framework provides a structured set of rules and best practices to ensure effective and reliable test automation. It helps testers create and manage test cases more efficiently, reducing effort and improving consistency. By using a testing framework, teams can minimize testing time and costs, decrease the risk of errors, and enhance test accuracy.
+## Set the Project Timezone
 
-### How to Change the Testing Framework
+Dates in the project are shown in UTC+00:00 by default. If your team works in another timezone, set it for the project.
 
-You can change the testing framework to meet your needs. To do this, follow these steps:
+1. Turn on [Administration mode](#open-administration-mode).
+2. Select your timezone in the **Timezone** field.
+3. Click **Update**.
 
-1. Click on **Settings** in the sidebar
-2. Click the **Project** button
-3. Enable **Administration** mode
-4. Click **OK** in the popup **’Are you sure?’**
+![The Timezone list on the Project settings page](./images/settings-timezone.png)
 
-![Administration_Mode](./images/att1_238.png)
+To set your personal timezone, use your **Account** page.
 
-5. Select **’Project Framework’** from the dropdown
-6. Select a programming language you use in **’Project Language’** dropdown
-7. Click **Update** button
-8. Click **OK** to save the changes
+## Change the Testing Framework
 
-![Project_Framework&Language](./images/att2_238.png)
+1. Turn on [Administration mode](#open-administration-mode).
+2. Select a framework in **Project Framework**.
+3. Select a programming language in **Project Language**.
+4. Click **Update** and confirm.
 
-In addition, when **’Administration’** mode is activated, you can:
+![The Timezone, Project Framework, and Project Language fields](./images/settings-framework.png)
 
-1. Delete the project – Click the **’Delete Project’** button
-2. Then confirm by clicking **’OK’** in the popup
+Testomat.io creates a new code template for the framework and sets it as default. Your existing templates stay.
 
-![Delete_Project](./images/att3_238.png)
+## Archive or Delete a Project
 
-3. Archive the project – Click the **’Archive’** button
-4. Then confirm by clicking **’OK’** in the popup
+1. Turn on [Administration mode](#open-administration-mode).
+2. Click **Archive** or **Delete Project** at the bottom of the page.
+3. Confirm your choice.
 
-![Archive_Project](./images/att4_238.png)
+| Button | What happens |
+| --- | --- |
+| **Archive** | The project moves to the archive. You can restore it later. |
+| **Delete Project** | The project and its data are deleted for good. This can't be undone. |
 
-If you don’t see **’Administration’** mode, please note that this option is available only to users with **Manager** or **Owner** roles at the company level.
-For more details on **’How to Manage Company Roles’**, please explore here <a href="https://docs.testomat.io/management/company/users-and-permissions/#how-to-manage-team-members-on-company-level">Manage Company Roles</a>
+:::note
+
+**Archive** is available on the **Professional** and **Enterprise** plans. See [Plan Features Comparison](https://docs.testomat.io/management/company/plan-features-comparison/).
+
+:::
 
 ## Purge Old Runs
 
-To help manage storage and keep your test runs organized, the system automatically removes old runs based on a configurable storage period. Below are key details and guidelines about how this feature works and how you can control it:
+To keep the **Runs** page focused on current work, Testomat.io moves old runs to the archive after a period you set:
 
-- By default, all test runs (both archived and unarchived) are stored for **90 days**
-- Only users with **Owner** or **Manager** roles can change the storage period to any value **up to 365 days**
-- Test runs that exceed the configured storage period are **automatically archived** on a daily basis
-- Changing the storage period affects the next daily purge according to the new setting
-- Purged rusn are compressed and moved to the archive, where you can still restore it. Only deleting it from the archive removes it
+- By default, runs stay on the **Runs** page for **90 days**
+- Only users with **Owner** or **Manager** roles can change the period: up to **365 days** on paid plans, and up to **60 days** on the Free plan
+- Every day, finished runs older than the period are purged: they are compressed and moved to the archive, where you can restore them
+- Runs that you archived yourself are not purged
+- The archive has no time limit: runs stay there until you delete them
+- Changing the period affects the next daily purge
 - Deletion from archive is permanent and irreversible — deleted archived runs **cannot be restored**, even via the Pulse page
 
-To adjust the storage period:
+To change the period:
 
+1. Click **Settings** in the sidebar.
+2. Click **Project**.
+3. Enter the number of days in the **Purge Old Runs** section.
+4. Click **Save**.
 
-1. Click on **Settings** in the sidebar
-2. Click the **Project** button
-3. In the **Purge Old Runs** section, set the number of days (up to 365) you wish to keep the test runs
-4. Click the **Save** button to apply the changes
+![The Purge Old Runs section with 365 days](./images/settings-purge-old-runs.png)
 
-After saving, a confirmation message will appear: **'Purge Old Runs settings have been successfully updated'**
+You see the message **Settings updated successfully!**
 
-![Purge Old Runs settings have been successfully updated](./images/att_1207.png)
+## Next Steps
+
+- [Purge Runs and RunGroups](https://docs.testomat.io/project/runs/purge-runs-and-rungroups/)
+- [Archive and Unarchive Runs](https://docs.testomat.io/project/runs/archive-and-unarchive-runs/)
