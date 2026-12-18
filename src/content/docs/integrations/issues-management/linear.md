@@ -61,7 +61,6 @@ The new profile appears on the **Issues management** page, next to any other sys
 | Field | What it sets |
 | --- | --- |
 | **Status** | The workflow state of the issue. |
-| **Priority** | How urgent the issue is. |
 | **Assignee** | Who works on it. |
 | **Labels** | Linear labels. |
 | **Project** and **Project milestone** | Where the issue belongs in your Linear projects. |
@@ -96,6 +95,25 @@ If you do not select a profile, you see the message "Please select an integratio
 
 To link a defect that already exists, open **Link existing defect** and paste the key. With **Tracker** set to **Detect automatically**, Testomat.io recognizes a Linear key. If the project has more than one Linear profile, select a profile in **Integration**.
 
+## Set Severity with Linear Labels
+
+Linear has no severity field, so Testomat.io keeps the severity of a defect in a Linear label. It uses the labels your team already has:
+
+| Severity | Label in Linear |
+| --- | --- |
+| **critical** | `severity:critical` or `Severity > S1 - Critical` |
+| **high** | `severity:high` or `Severity > S2 - Major` |
+| **medium** | `severity:medium` or `Severity > S3 - Minor` |
+| **low** | `severity:low` or `Severity > S4 - Trivial` |
+
+When you change the severity in Testomat.io, the label on the Linear issue changes too. When you clear the severity, the label is removed.
+
+:::note
+
+Testomat.io doesn't create labels. If your team has no matching label, the severity stays only in Testomat.io. Linear **Priority** is not used as severity.
+
+:::
+
 ## Track Linear Defects
 
 Defects raised in Linear show up on the **Defects** page. Open the **Linear** tab to see only them, with their status, severity, and a link to each issue in Linear.
@@ -104,7 +122,7 @@ To pull the latest changes from Linear right away, click the **⋯** button in t
 
 ![The Defects page with the Linear tab open and the Sync Defects option](./images/linear/9-linear-defects.png)
 
-## See Testomat.io Items in Linear
+## Testomat.io Items in Linear
 
 When you link a test, suite, run, or requirement to a Linear issue, Testomat.io adds it to the issue as an attachment. Testomat.io does not post a comment, so the discussion in the issue stays clean.
 
