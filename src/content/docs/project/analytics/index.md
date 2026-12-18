@@ -23,17 +23,13 @@ All available widgets are selected and displayed on the main analytics board by 
 
 To change the board view:
 
-1. Go to **Settings**.
-2. Select the widgets you need.
-3. Click **Save** button.
+1. Click **Display view** at the top right of the **Analytics** page.
+2. In **Analytics settings**, select the widgets you need.
+3. Click **Save**.
 
-![Testomat.io - Analytics board set up](./images/1-display-settings.png)
+![The Analytics settings window with the list of widgets](./images/1-analytics-settings.png)
 
-To restore all settings to default:
-
-1. Go to **Settings**.
-2. Click **Default**.
-3. Click **Save** button.
+To go back to the default board, click **Default** in the same window, then click **Save**.
 
 ## AI Analytics Chat
 
@@ -215,12 +211,15 @@ The **Issue Trackers** widget is a traceability matrix for trackers other than J
 
 1. Go to **Analytics**.
 2. Click the **Issue Trackers** widget.
-3. Select a tracker tab.
-4. Click an issue to see its linked tests.
+3. Click an issue to see its linked tests.
 
 ![The Issue Trackers widget on the Analytics dashboard](./images/13-1-issue-tracker-widget.png)
 
-The number on the widget shows how many issues are linked. The page shows one tracker at a time.
+The number on the widget shows how many issues are linked. The page lists the issues of all your trackers together, and each issue shows its tracker's logo.
+
+![The Issue Trackers page with issues from several trackers, their run status, and coverage](./images/13-2-issue-trackers-page.png)
+
+To see one tracker, open the filter and select it in **Tracker**. The filter stays in the page URL, so you can share the filtered view with a teammate. To clear it, click **Cancel**.
 
 ## Defects Board
 

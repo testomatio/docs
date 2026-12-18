@@ -1,0 +1,41 @@
+<!-- H = 104 + 172 + 92 + 16 = 384 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 384" width="1100" height="384">
+  <defs>
+    <style>
+      @font-face { font-family:'THICCCBOI'; font-weight:400; src: local('THICCCBOI-Regular'), local('THICCCBOI'), url('https://cdn.jsdelivr.net/gh/wonderunit/font-thicccboi@master/fonts/Webfont/THICCCBOI-Regular.woff2') format('woff2'); }
+      @font-face { font-family:'THICCCBOI'; font-weight:500; src: local('THICCCBOI-Medium'), url('https://cdn.jsdelivr.net/gh/wonderunit/font-thicccboi@master/fonts/Webfont/THICCCBOI-Medium.woff2') format('woff2'); }
+      @font-face { font-family:'THICCCBOI'; font-weight:600; src: local('THICCCBOI-SemiBold'), url('https://cdn.jsdelivr.net/gh/wonderunit/font-thicccboi@master/fonts/Webfont/THICCCBOI-SemiBold.woff2') format('woff2'); }
+      text { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: geometricPrecision; }
+      .st { font-family:'THICCCBOI',sans-serif; font-size:20px; font-weight:600; letter-spacing:-0.01em; }
+      .sb { font-family:'THICCCBOI',sans-serif; font-size:16px; font-weight:500; }
+      .card { fill:#FFFFFF; stroke:#E5E5E5; stroke-width:1; }
+    </style>
+    <marker id="aa" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#6366F1"/></marker>
+    <marker id="an" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#737373"/></marker>
+    <filter id="cs" x="-8%" y="-15%" width="116%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.05"/></filter>
+  </defs>
+  
+<rect width="1100" height="384" fill="#FAFAFA"/>
+<text text-anchor="middle" x="550" y="68" style="font-family:'THICCCBOI',sans-serif;font-size:32px;font-weight:600;letter-spacing:-0.02em"><tspan fill="#171717">Link an existing </tspan><tspan fill="#6366F1">Plane</tspan><tspan fill="#171717"> work item</tspan></text>
+<g transform="translate(40, 104)">
+<line x1="304" y1="90" x2="356" y2="90" style="stroke:#6366F1;stroke-width:1.5;fill:none" marker-end="url(#aa)"/>
+<line x1="664" y1="90" x2="716" y2="90" style="stroke:#737373;stroke-width:1.5;fill:none" marker-end="url(#an)"/>
+<rect x="0" y="8" width="300" height="164" rx="12" style="fill:#6366F1;stroke:#4F46E5;stroke-width:1" filter="url(#cs)"/>
+<svg x="20" y="28" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244"/></svg>
+<text class="st" x="20" y="82" fill="#FFFFFF">Paste the URL</text>
+<text class="sb" x="20" y="110" fill="#C7D2FE">A Plane work item URL</text>
+<text class="sb" x="20" y="134" fill="#C7D2FE">in Link to Issue.</text>
+<rect class="card" x="360" y="8" width="300" height="164" rx="12" filter="url(#cs)"/>
+<svg x="380" y="28" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+<text class="st" x="380" y="82" fill="#171717">Title Pulled In</text>
+<text class="sb" x="380" y="110" fill="#737373">Testomat.io shows the title</text>
+<text class="sb" x="380" y="134" fill="#737373">with the Plane icon.</text>
+<rect class="card" x="720" y="8" width="300" height="164" rx="12" filter="url(#cs)"/>
+<svg x="740" y="28" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15L3 9m0 0l6-6M3 9h12a6 6 0 010 12h-3"/></svg>
+<text class="st" x="740" y="82" fill="#171717">Link Added in Plane</text>
+<text class="sb" x="740" y="110" fill="#737373">A link to the test appears</text>
+<text class="sb" x="740" y="134" fill="#737373">in the Links section.</text>
+<path d="M870.0 176 V232 H150.0 V180" style="stroke:#6366F1;stroke-width:1.5;fill:none;stroke-dasharray:5 5" marker-end="url(#aa)"/>
+<rect x="395.0" y="218" width="230" height="28" rx="14" fill="#EEF2FF" stroke="#C7D2FE"/>
+<text class="sb" text-anchor="middle" x="510.0" y="238" fill="#4F46E5">Connected both ways</text>
+</g></svg>

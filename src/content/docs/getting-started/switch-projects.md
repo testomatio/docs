@@ -27,9 +27,11 @@ You can also move through the list with the arrow keys and press **Enter** to op
 
 | Section | What it shows |
 | --- | --- |
-| **Recent** | The 3 projects you worked in last |
+| **Recent** | Up to 3 projects you opened last, the latest first. It shows after you open your first project. |
 | **Other projects** | All other projects, sorted by name |
 | **All projects** | A link to the full projects list |
+
+![The project switcher with the Recent and Other projects sections and the All projects link](./images/project-switcher-sections.png)
 
 When you type in the search field, the list shows all matching projects in one block.
 

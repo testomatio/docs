@@ -55,13 +55,36 @@ The dialog looks the same when you ask for a review of several items at once. Se
 4. Optional: type your review in **Your review**.
 5. Click **Approve** or **Request changes**.
 
-![The Submit review tab with the Request changes and Approve buttons](./images/review-items-in-bulk/3-submit-review.png)
+![The Submit review tab of the Reviews dialog with the Advanced view link, the Comments button, and the Request changes and Approve buttons](./images/approvals-and-reviews/7-submit-review.png)
 
 Done. The item gets its new status, and the person who asked for the review gets an email with your comment.
 
 You can review an item even if nobody asked you. Any teammate who can review can approve it or request changes, except the author of the item.
 
 To change your decision, open the **Reviews** dialog again and select the other button. To take your decision back, delete your review comment.
+
+## Review a Test Side by Side
+
+Read a test and write your review at the same time: the review opens as a panel next to the test in the editor.
+
+1. Open the test and click **Review requested** under the title.
+2. On the **Submit review** tab, click **Advanced view**.
+3. Write your review in the panel next to the test.
+4. Click **Approve** or **Request changes**.
+
+![The test editor with the review panel next to the test description](./images/approvals-and-reviews/8-review-panel.png)
+
+In the editor, the **Review requested** button above the title opens and closes the panel. The panel stays open when you switch between **Markdown**, **Rich editor**, and **Preview**, and it works in the Gherkin editor too. Your text stays when you switch tabs.
+
+To quote a part of the test, select it in the Markdown or Gherkin editor and click **Add to review**. The text appears in your review, so the author sees exactly what you mean.
+
+## Open the Comments of an Item
+
+Click **Comments** at the bottom of the **Reviews** dialog. The comments of the item open on the right, with the cursor in the comment box.
+
+![The Reviews dialog with the Comments button](./images/approvals-and-reviews/6-reviews-comments.png)
+
+To ask a reviewer for another look, click **Re-request** next to their name in the **Reviews** dialog.
 
 ## Review Statuses
 

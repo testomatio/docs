@@ -84,22 +84,28 @@ The new profile appears on the **Issues management** page. A project can hold se
 1. Go to the **Tests** page.
 2. Open a test or a suite.
 3. Click the (`...`) menu and select **Link to Issue**.
-4. Pick your Plane profile.
-5. Click **Create new issue**.
+4. On the **Create new issue** tab, pick your Plane profile.
+5. Enter the **Title**. The **Description** is optional.
+6. Optional: select the work item type in **Type**, under **Title**.
+7. Click **Create Issue**.
 
-The work item appears in your Plane project with the description and a link back to the test, and its Plane URL shows on the test. You can do the same for a suite or for a failed test in a run report.
+![The Link to Issue window with a Plane profile selected and the Title and Description fields](./images/plane/6-link-to-issue-plane.png)
+
+If you skip **Type**, Plane uses the default type of your project. The field doesn't show if your Plane project has no work item types. The same field is there when you raise a defect.
+
+The work item appears in your Plane project with the description, and the link back to the test is in its **Links** section. The Plane URL shows on the test. You can do the same for a suite or for a failed test in a run report.
 
 ## Link an Existing Plane Issue
 
 Paste the Plane URL into **Link to Issue**. Testomat.io recognizes it as Plane, pulls in the title, and shows it with the Plane icon.
 
-Plane gets a comment on the work item with a link back to Testomat.io, so the connection is visible from both sides.
+![Link an existing Plane work item: paste the URL, Testomat.io pulls in the title, and Plane gets a link back to the test](./images/plane/link-existing-plane-item.png)
+
+Plane gets a link back to the test in the **Links** section of the work item, so the connection is visible from both sides.
 
 ## Defects Stay in Step with Plane
 
-A defect raised from a Plane link keeps its title, description, status, severity, and comments in step with the work item. Edit the defect in Testomat.io and the change goes back to Plane.
-
-Severity and Plane priority map onto each other both ways:
+A defect raised from a Plane link keeps its title, description, status, severity, and comments in step with the work item. Edit the defect in Testomat.io and the change goes back to Plane. Severity and Plane priority map onto each other both ways:
 
 | Testomat.io severity | Plane priority |
 | --- | --- |
@@ -111,9 +117,7 @@ Severity and Plane priority map onto each other both ways:
 
 ## Keep Requirements Up to Date
 
-Plane items you add as requirements refresh **once a day**, so edits made in Plane reach Testomat.io on their own.
-
-When you need the latest version right away, refresh that requirement by hand:
+Plane items you add as requirements refresh **once a day**, so edits made in Plane reach Testomat.io on their own. When you need the latest version right away, refresh that requirement by hand:
 
 1. Go to the **Requirements** page.
 2. Open the requirement.
