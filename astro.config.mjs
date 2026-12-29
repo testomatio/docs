@@ -89,6 +89,7 @@ export default defineConfig({
 					items: [
 						{ label: 'Start from Scratch', link: '/getting-started'},
 						{ label: 'Switch Between Projects', link: '/getting-started/switch-projects'},
+						{ label: 'Search in Testomat.io', link: '/getting-started/search-in-testomatio'},
 						{ label: 'Explore Testomat.io Apps', link: '/getting-started/testomat-apps'},
 					],
 				},
